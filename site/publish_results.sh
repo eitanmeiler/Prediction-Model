@@ -3,7 +3,7 @@
 # which the Opening Night page on eitanmeiler.com reads live. No-op if nothing changed.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-PUB="${OPENING_NIGHT_DATA:-$HOME/Desktop/Claude Projects/Opening Night Data}"
+PUB="${OPENING_NIGHT_DATA:-$HOME/Library/Application Support/OpeningNight/opening-night-data}"  # outside iCloud (iCloud offloading hung git)
 [ -d "$PUB/.git" ] || git clone -q https://github.com/eitanmeiler/opening-night-data.git "$PUB"
 git -C "$PUB" pull -q --rebase
 "$ROOT/.venv/bin/python" "$ROOT/site/export_results.py" --out "$PUB/results.json" > /dev/null
