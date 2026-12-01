@@ -1,0 +1,530 @@
+[
+ {
+  "title": "The Cat in the Hat",
+  "release_date": "2026-11-06",
+  "basis": "retro",
+  "volume": 145648.24198700002,
+  "forecast_m": 19.6,
+  "actual_m": 20.003,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.115,
+   "mids_ok": false,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<12m",
+    "market": 0.126,
+    "ours": 0.182,
+    "v3": 0.182
+   },
+   {
+    "label": "12m-14m",
+    "market": 0.188,
+    "ours": 0.085,
+    "v3": 0.085
+   },
+   {
+    "label": "14m-16m",
+    "market": 0.251,
+    "ours": 0.087,
+    "v3": 0.087
+   },
+   {
+    "label": "16m-18m",
+    "market": 0.202,
+    "ours": 0.084,
+    "v3": 0.084
+   },
+   {
+    "label": "18m-20m",
+    "market": 0.157,
+    "ours": 0.077,
+    "v3": 0.077
+   },
+   {
+    "label": "20m+",
+    "market": 0.076,
+    "ours": 0.485,
+    "v3": 0.485
+   }
+  ],
+  "actual_bracket": "20m+",
+  "rps": {
+   "ours": 0.1372,
+   "v3": 0.1372,
+   "market": 0.375
+  },
+  "log": {
+   "ours": -0.723,
+   "v3": -0.723,
+   "market": -2.574
+  },
+  "positions": [
+   {
+    "bracket": "12m-14m",
+    "side": "NO",
+    "cost": 0.8,
+    "p_ours": 0.915,
+    "won": true,
+    "pnl": 24.8
+   },
+   {
+    "bracket": "14m-16m",
+    "side": "NO",
+    "cost": 0.73,
+    "p_ours": 0.913,
+    "won": true,
+    "pnl": 36.72
+   },
+   {
+    "bracket": "16m-18m",
+    "side": "NO",
+    "cost": 0.785,
+    "p_ours": 0.916,
+    "won": true,
+    "pnl": 27.17
+   },
+   {
+    "bracket": "20m+",
+    "side": "YES",
+    "cost": 0.095,
+    "p_ours": 0.485,
+    "won": true,
+    "pnl": 951.73
+   }
+  ]
+ },
+ {
+  "title": "Godzilla Minus Zero",
+  "release_date": "2026-11-06",
+  "basis": "retro",
+  "volume": 270210.036454,
+  "forecast_m": 13.4,
+  "actual_m": 30.628,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.057,
+   "mids_ok": true,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<28m",
+    "market": 0.227,
+    "ours": 0.913,
+    "v3": 0.913
+   },
+   {
+    "label": "28m-31m",
+    "market": 0.345,
+    "ours": 0.026,
+    "v3": 0.026
+   },
+   {
+    "label": "31m-34m",
+    "market": 0.194,
+    "ours": 0.018,
+    "v3": 0.018
+   },
+   {
+    "label": "34m-37m",
+    "market": 0.161,
+    "ours": 0.012,
+    "v3": 0.012
+   },
+   {
+    "label": "37m-40m",
+    "market": 0.051,
+    "ours": 0.009,
+    "v3": 0.009
+   },
+   {
+    "label": "40m-43m",
+    "market": 0.018,
+    "ours": 0.006,
+    "v3": 0.006
+   },
+   {
+    "label": "43m+",
+    "market": 0.004,
+    "ours": 0.016,
+    "v3": 0.016
+   }
+  ],
+  "actual_bracket": "28m-31m",
+  "rps": {
+   "ours": 0.1401,
+   "v3": 0.1401,
+   "market": 0.0491
+  },
+  "log": {
+   "ours": -3.646,
+   "v3": -3.646,
+   "market": -1.063
+  },
+  "positions": [
+   {
+    "bracket": "<28m",
+    "side": "YES",
+    "cost": 0.25,
+    "p_ours": 0.913,
+    "won": false,
+    "pnl": -100.75
+   },
+   {
+    "bracket": "28m-31m",
+    "side": "NO",
+    "cost": 0.645,
+    "p_ours": 0.974,
+    "won": false,
+    "pnl": -100.36
+   },
+   {
+    "bracket": "31m-34m",
+    "side": "NO",
+    "cost": 0.805,
+    "p_ours": 0.982,
+    "won": true,
+    "pnl": 24.03
+   },
+   {
+    "bracket": "34m-37m",
+    "side": "NO",
+    "cost": 0.84,
+    "p_ours": 0.988,
+    "won": true,
+    "pnl": 18.89
+   }
+  ]
+ },
+ {
+  "title": "Ghost Soldier",
+  "release_date": "2026-11-11",
+  "basis": "retro",
+  "volume": 21333.133440999998,
+  "forecast_m": 4.0,
+  "actual_m": 3.74,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.63,
+   "mids_ok": false,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<3m",
+    "market": 0.236,
+    "ours": 0.342,
+    "v3": 0.342
+   },
+   {
+    "label": "3m-4m",
+    "market": 0.184,
+    "ours": 0.158,
+    "v3": 0.158
+   },
+   {
+    "label": "4m-5m",
+    "market": 0.135,
+    "ours": 0.124,
+    "v3": 0.124
+   },
+   {
+    "label": "5m-6m",
+    "market": 0.178,
+    "ours": 0.093,
+    "v3": 0.093
+   },
+   {
+    "label": "6m-7m",
+    "market": 0.172,
+    "ours": 0.069,
+    "v3": 0.069
+   },
+   {
+    "label": "7m+",
+    "market": 0.095,
+    "ours": 0.215,
+    "v3": 0.215
+   }
+  ],
+  "actual_bracket": "3m-4m",
+  "rps": {
+   "ours": 0.127,
+   "v3": 0.127,
+   "market": 0.134
+  },
+  "log": {
+   "ours": -1.846,
+   "v3": -1.846,
+   "market": -1.693
+  },
+  "positions": [
+   {
+    "bracket": "3m-4m",
+    "side": "NO",
+    "cost": 0.71,
+    "p_ours": 0.842,
+    "won": false,
+    "pnl": -100.29
+   },
+   {
+    "bracket": "5m-6m",
+    "side": "NO",
+    "cost": 0.72,
+    "p_ours": 0.907,
+    "won": true,
+    "pnl": 38.61
+   },
+   {
+    "bracket": "6m-7m",
+    "side": "NO",
+    "cost": 0.73,
+    "p_ours": 0.931,
+    "won": true,
+    "pnl": 36.72
+   }
+  ]
+ },
+ {
+  "title": "Ebenezer",
+  "release_date": "2026-11-13",
+  "basis": "retro",
+  "volume": 113305.14228800002,
+  "forecast_m": 15.4,
+  "actual_m": 19.012,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.119,
+   "mids_ok": false,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<16m",
+    "market": 0.026,
+    "ours": 0.528,
+    "v3": 0.528
+   },
+   {
+    "label": "16m-19m",
+    "market": 0.098,
+    "ours": 0.123,
+    "v3": 0.123
+   },
+   {
+    "label": "19m-22m",
+    "market": 0.393,
+    "ours": 0.094,
+    "v3": 0.094
+   },
+   {
+    "label": "22m-25m",
+    "market": 0.322,
+    "ours": 0.07,
+    "v3": 0.07
+   },
+   {
+    "label": "25m-28m",
+    "market": 0.094,
+    "ours": 0.051,
+    "v3": 0.051
+   },
+   {
+    "label": "28m+",
+    "market": 0.067,
+    "ours": 0.135,
+    "v3": 0.135
+   }
+  ],
+  "actual_bracket": "19m-22m",
+  "rps": {
+   "ours": 0.1641,
+   "v3": 0.1641,
+   "market": 0.0559
+  },
+  "log": {
+   "ours": -2.365,
+   "v3": -2.365,
+   "market": -0.933
+  },
+  "positions": [
+   {
+    "bracket": "19m-22m",
+    "side": "NO",
+    "cost": 0.57,
+    "p_ours": 0.906,
+    "won": false,
+    "pnl": -100.43
+   },
+   {
+    "bracket": "22m-25m",
+    "side": "NO",
+    "cost": 0.65,
+    "p_ours": 0.93,
+    "won": true,
+    "pnl": 53.5
+   }
+  ]
+ },
+ {
+  "title": "How to Rob a Bank",
+  "release_date": "2026-11-13",
+  "basis": "retro",
+  "volume": 47293.444251999994,
+  "forecast_m": 7.3,
+  "actual_m": 5.186,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.01,
+   "mids_ok": true,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<7m",
+    "market": 0.916,
+    "ours": 0.476,
+    "v3": 0.476
+   },
+   {
+    "label": "7m-9m",
+    "market": 0.054,
+    "ours": 0.14,
+    "v3": 0.14
+   },
+   {
+    "label": "9m-11m",
+    "market": 0.013,
+    "ours": 0.103,
+    "v3": 0.103
+   },
+   {
+    "label": "11m-13m",
+    "market": 0.006,
+    "ours": 0.074,
+    "v3": 0.074
+   },
+   {
+    "label": "13m-15m",
+    "market": 0.005,
+    "ours": 0.053,
+    "v3": 0.053
+   },
+   {
+    "label": "15m+",
+    "market": 0.005,
+    "ours": 0.154,
+    "v3": 0.154
+   }
+  ],
+  "actual_bracket": "<7m",
+  "rps": {
+   "ours": 0.1133,
+   "v3": 0.1133,
+   "market": 0.0017
+  },
+  "log": {
+   "ours": -0.742,
+   "v3": -0.742,
+   "market": -0.088
+  },
+  "positions": [
+   {
+    "bracket": "<7m",
+    "side": "NO",
+    "cost": 0.085,
+    "p_ours": 0.524,
+    "won": false,
+    "pnl": -100.92
+   }
+  ]
+ },
+ {
+  "title": "The Hunger Games: Sunrise on the Reaping",
+  "release_date": "2026-11-20",
+  "basis": "retro",
+  "volume": 222393.261727,
+  "forecast_m": 43.6,
+  "actual_m": 119.319,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.01,
+   "mids_ok": true,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<65m",
+    "market": 0.003,
+    "ours": 0.77,
+    "v3": 0.729
+   },
+   {
+    "label": "65m-75m",
+    "market": 0.009,
+    "ours": 0.072,
+    "v3": 0.08
+   },
+   {
+    "label": "75m-85m",
+    "market": 0.008,
+    "ours": 0.049,
+    "v3": 0.057
+   },
+   {
+    "label": "85m-95m",
+    "market": 0.016,
+    "ours": 0.034,
+    "v3": 0.04
+   },
+   {
+    "label": "95m-105m",
+    "market": 0.125,
+    "ours": 0.023,
+    "v3": 0.028
+   },
+   {
+    "label": "105m+",
+    "market": 0.839,
+    "ours": 0.052,
+    "v3": 0.068
+   }
+  ],
+  "actual_bracket": "105m+",
+  "rps": {
+   "ours": 0.7699,
+   "v3": 0.7243,
+   "market": 0.0056
+  },
+  "log": {
+   "ours": -2.953,
+   "v3": -2.695,
+   "market": -0.176
+  },
+  "positions": [
+   {
+    "bracket": "105m+",
+    "side": "NO",
+    "cost": 0.163,
+    "p_ours": 0.948,
+    "won": false,
+    "pnl": -100.84
+   }
+  ]
+ }
+]

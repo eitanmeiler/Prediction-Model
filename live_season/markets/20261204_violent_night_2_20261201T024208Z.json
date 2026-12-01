@@ -1,0 +1,107 @@
+{
+ "film_id": "20261204_violent_night_2",
+ "title": "Violent Night 2",
+ "release_date": "2026-12-04",
+ "snapshot_utc": "20261201T024208Z",
+ "source": "Polymarket (gamma API, public)",
+ "market": {
+  "title": "\"Violent Night 2\" Opening Weekend Box Office",
+  "slug": "violent-night-2-opening-weekend-box-office-20261123",
+  "volume": 4201.345184,
+  "taker_base_fee": 1000,
+  "fee_schedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "description": "This market will resolve according to how much \"Violent Night 2\" will gross domestically on its 3-day wide opening weekend (December 4 - 6).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) figure for that weekend is available, and no later than January 6, 2027, 11:59 PM ET. The primary resolution source is the figure for the weekend of December 4 - 6 in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 6, 2027, 11:59 PM ET, this mark",
+  "brackets": [
+   {
+    "label": "<6m",
+    "low_m": 0.0,
+    "high_m": 6.0,
+    "mid": 0.0265,
+    "best_bid": 0.01,
+    "best_ask": 0.043,
+    "last": null,
+    "volume": 162.521388,
+    "closed": false,
+    "token_yes": "96317008124120968929937059679823791518474245995706618082276646493641868264047"
+   },
+   {
+    "label": "6m-8m",
+    "low_m": 6.0,
+    "high_m": 8.0,
+    "mid": 0.09,
+    "best_bid": 0.06,
+    "best_ask": 0.12,
+    "last": null,
+    "volume": 120.0,
+    "closed": false,
+    "token_yes": "70918481516712508891869410379238856423180183469679514819414939740658992555609"
+   },
+   {
+    "label": "8m-10m",
+    "low_m": 8.0,
+    "high_m": 10.0,
+    "mid": 0.22,
+    "best_bid": 0.21,
+    "best_ask": 0.23,
+    "last": 0.25,
+    "volume": 295.029406,
+    "closed": false,
+    "token_yes": "47852287883717679684722196175489065938096387951545525822221715997793768199704"
+   },
+   {
+    "label": "10m-12m",
+    "low_m": 10.0,
+    "high_m": 12.0,
+    "mid": 0.355,
+    "best_bid": 0.35,
+    "best_ask": 0.36,
+    "last": 0.4,
+    "volume": 812.3437759999999,
+    "closed": false,
+    "token_yes": "95831065217000671844461718276244780755772256765734641197947391483704360883384"
+   },
+   {
+    "label": "12m-14m",
+    "low_m": 12.0,
+    "high_m": 14.0,
+    "mid": 0.195,
+    "best_bid": 0.17,
+    "best_ask": 0.22,
+    "last": 0.3,
+    "volume": 1140.403899,
+    "closed": false,
+    "token_yes": "105827832096602502538655360676016725252172703625166543719147012877963635324471"
+   },
+   {
+    "label": "14m-16m",
+    "low_m": 14.0,
+    "high_m": 16.0,
+    "mid": 0.05,
+    "best_bid": 0.03,
+    "best_ask": 0.07,
+    "last": 0.03,
+    "volume": 438.201965,
+    "closed": false,
+    "token_yes": "100283409639348996031428130926026923418299298611478448076648929393944133164086"
+   },
+   {
+    "label": "16m+",
+    "low_m": 16.0,
+    "high_m": null,
+    "mid": 0.11,
+    "best_bid": 0.1,
+    "best_ask": 0.12,
+    "last": 0.13,
+    "volume": 1232.84475,
+    "closed": false,
+    "token_yes": "64989580489422213581841656049057754457548334270975701944871812581918260967131"
+   }
+  ]
+ },
+ "companions": []
+}
