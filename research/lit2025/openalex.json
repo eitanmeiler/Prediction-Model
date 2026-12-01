@@ -1,0 +1,172 @@
+[
+ {
+  "query": "Potential overinterpretation of results in the abstracts of machine learning studies for movie box office revenue prediction",
+  "title": "Potential overinterpretation of results in the abstracts of machine learning studies for movie box office revenue prediction: a systematic review",
+  "year": 2026,
+  "venue": "Journal of Revenue and Pricing Management",
+  "doi": "https://doi.org/10.1057/s41272-026-00574-9",
+  "oa_url": "https://link.springer.com/content/pdf/10.1057/s41272-026-00574-9.pdf",
+  "cited": 2,
+  "abstract": "Machine learning (ML) has significantly advanced the prediction of movie box office revenue (MBOR). However, ML studies are subject to the risk of overinterpretation, defined as the misuse of language so that evaluation results appear overly positive. This phenomenon is particularly acute in the abstract, which serves as the primary tool for attracting readership, thereby creating the potential for overemphasis on the most favorable results. To assess the frequency and prevalence of overinterpretation in study abstracts, we conducted a prospectively registered systematic review of the MBOR literature. Three databases (Scopus, IEEE Digital Library, and ACM Digital Library) were searched for English-language peer-reviewed articles published until 2024. We evaluated 46 eligible articles for nine reporting practices adapted from a classification of overinterpretation in biomedical literature. The most prevalent practices in the abstract were the omission of performance metrics (87%) and inappropriate use of strong and leading words (43%). The absence of mean absolute percentage error (MAPE, 30%) and coefficient of determination (R 2, 24%) in the abstract was also common, even though these metrics were provided in the main text. Contrary to expectation, no inappropriate extrapolation of evaluation results in abstracts was found. This review highlights the diversity of reporting practices in the abstracts of ML-based MBOR studies. We submit recommendations for enhanced reporting, which can promote the accurate interpretation of evaluation results and the synthesis of evidence from multiple studies."
+ },
+ {
+  "query": "Forecasting box office revenue using AI algorithms and consumer search behavior",
+  "title": "Forecasting box office revenue using AI algorithms and consumer search behavior",
+  "year": 2025,
+  "venue": "Journal of Revenue and Pricing Management",
+  "doi": "https://doi.org/10.1057/s41272-025-00568-z",
+  "oa_url": null,
+  "cited": 2,
+  "abstract": ""
+ },
+ {
+  "query": "Copycat vs. Original: Multi-modal Pretraining and Variable Importance in Box-office Prediction",
+  "title": "Copycat vs. Original: Multi-Modal Pretraining and Variable Importance in Box-Office Prediction",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "doi": "https://doi.org/10.1109/tmm.2026.3654454",
+  "oa_url": "https://arxiv.org/pdf/2509.15277",
+  "cited": 1,
+  "abstract": "Movie production and investment are associated with a high level of risk, motivating machine learning research to predict box-office revenue. Furthermore, identifying variables that have a significant influence on box-office revenue may aid in human decision-making. In this study, we collect a large movie dataset, including user-generated keywords and movie posters, and integrate these modalities to better predict box-office revenue. We utilize visual information from movie posters to visually ground the movie keywords, thereby acquiring more semantically precise text representations, resulting in a substantial 14.5% enhancement in box-office prediction accuracy. Also, we develop metrics to quantify content similarity based on the keywords, facilitating the identification of \u201ccopycat movies,\u201d a term that can be extended beyond traditional sequels and franchise movies. Subsequently, we analyze the importance of copycat features in box-office revenue prediction using two explanatory methods: Attention Rollout and LIME. Our analyses show the importance of copycat features in box-office prediction and reveal a positive relationship between copycat movies and box-office revenues. However, this effect diminishes with an increase in the number of similar movies and the similarity of their content. Overall, our work establishes a comprehensive process of predicting movie box-office revenue by utilizing multi-modal data and providing valuable business insights."
+ },
+ {
+  "query": "The Gerber Method: Using Multipliers for Daily Box Office Prediction",
+  "title": "The Gerber Method: Using Multipliers for Daily Box Office Prediction",
+  "year": 2025,
+  "venue": "Rice Research Repository (Rice University)",
+  "doi": null,
+  "oa_url": null,
+  "cited": 0,
+  "abstract": "The movie industry is important to the United States both culturally and financially. A core part of the movie industry is exhibition at the domestic box office. This paper proposes and implements a model to predict the daily box office gross of a film over the entire course of its time in theaters. Using a novel approach based on daily, weekly, and seasonal multipliers, the model creates a robust time series which it updates as new data becomes available. To do this, comparison movies are found using a K-nearest neighbors model; then the individual characteristics of these similar movies are combined with a set of predicted multipliers. The model is trained on a dataset of over 3,000 movies and their box office grosses from 2015 to 2025. This approach is not only novel, but the daily time series modeling is something no other paper has attempted. Overall, we find very strong results with a median weighted mean absolute percentage difference (WMAPD) of 0.2."
+ },
+ {
+  "query": "When accuracy does not improve decisions: a decision-outcome validation framework for cross-regional box office forecasting",
+  "title": "When accuracy does not improve decisions: a decision-outcome validation framework for cross-regional box office forecasting",
+  "year": 2026,
+  "venue": "Research Square",
+  "doi": "https://doi.org/10.21203/rs.3.rs-10573773/v1",
+  "oa_url": "https://www.researchsquare.com/article/rs-10573773/latest.pdf",
+  "cited": 0,
+  "abstract": "Cross-regional box office forecasting is routinely evaluated with predictive accuracy on randomly split samples, yet the models that minimize root mean squared error are not necessarily the models that produce better market selection decisions. This paper develops a decision-outcome validation framework in which forecast models are compared through a budget-constrained market selection problem, using temporal walk-forward holdouts, region-out and film-out generalization protocols, and top-k payoff, regret and hit rate as the evaluation criteria. The framework is applied to a web-sourced panel of 14 Chinese films released between 2023 and 2025, covering 76 film market pairs and 18 overseas territories with weekly gross data. Five models are compared, including a panel model with market fixed effects, regularized regression, gradient boosting and a decision-aware ranking model. The accuracy-optimal and decision-optimal models diverge in 22 of 30 validation folds. In the temporal fold covering the 2025 releases, the decision-optimal model captures 89.3 percent of the achievable revenue share, against 88.7 percent for the accuracy-optimal model and 78.9 percent for the boosting model that the weekly accuracy rankings favored, and the payoff gap between decision-based and accuracy-based selection is $152,746. Accuracy differences between models are statistically significant in three of the four temporal folds, and the decision ranking is robust to regularization strength, tree depth and the outcome window, while stronger regularization improves accuracy but lowers decision payoff. Paired bootstrap intervals for the payoff difference between decision-based and accuracy-based selection are positive across random and film-out folds, although the small number of folds limits statistical power. A Monte Carlo study with heteroscedastic market errors shows that divergence between accuracy and decision rankings is systematic when overall accuracy is balanced, and disappears only when one model dominates on both criteria. The results imply that accuracy-oriented validation with random splits is not a neutral protocol for cross-regional forecasting, and that decision outcomes should be reported alongside conventional error metrics."
+ },
+ {
+  "query": "Opening Weekend Box Office Surprises and Abnormal Stock Returns",
+  "title": "Fake team, real sponsors, unexpected returns: Prediction and stock market responses to authentic brand integration in F1 The Movie",
+  "year": 2026,
+  "venue": "Research Square",
+  "doi": "https://doi.org/10.21203/rs.3.rs-11495833/v1",
+  "oa_url": "https://www.researchsquare.com/article/rs-11495833/latest.pdf",
+  "cited": 0,
+  "abstract": "Marketing-finance research typically dates the value of a marketing investment to its announcement, leaving later revaluations challenging to observe given that the expectations of investors are rarely measurable. We examine the sponsors authentically integrated into F1 The Movie, whose sponsorships were public before release and whose opening outperformed expectations. A real-money prediction market (Polymarket) benchmarks those expectations: the implied probability of a domestic opening above $55 million rose from about 50% to 87% during trading on the U.S. release day. An event study of seven publicly-traded integrated firms reveals cumulative average abnormal returns of 1.88% on the release day and 2.75% across the opening weekend. The findings suggest that authentic integration binds sponsor value to the property\u2019s performance, and that investors revalue sponsors when that performance departs from expectations."
+ },
+ {
+  "query": "Do EEG metrics derived from trailers predict the commercial success of movies",
+  "title": "Do EEG Metrics Derived from Trailers Predict the Commercial Success of Movies? A Systematic Analysis of Five Independent Datasets",
+  "year": 2025,
+  "venue": "Journal of Marketing Research",
+  "doi": "https://doi.org/10.1177/00222437241309875",
+  "oa_url": "https://pure.eur.nl/ws/files/246355518/boksem-et-al-2024-do-eeg-metrics-derived-from-trailers-predict-the-commercial-success-of-movies-a-systematic-analysis.pdf",
+  "cited": 8,
+  "abstract": "This research explores whether neural activity in response to movie trailers is consistently related to commercial success for the movies they promote. A systematic analysis of electroencephalography (EEG) recordings from a large sample of participants (n = 188) viewing a large set of movie trailers (k = 161) originating from multiple and internationally diverse datasets was performed. Several metrics that have previously been associated with commercial success\u2014alpha, theta, beta, and gamma oscillations; alpha asymmetry; and intersubject correlations\u2014were investigated. Only gamma activity was predictive of commercial success (box office revenue) above and beyond characteristics of the movie and self-reported liking. Importantly, the predictive power of gamma activity generalizes to new movies: Out-of-sample predictions improve significantly with gamma activity as a predictor. In addition, the findings provide initial evidence that mental processes associated with understanding and comprehension may underlie this gamma response. For movie marketing, the findings suggest that gamma activity elicited by movie trailers can be used to optimize trailers for maximum understanding and to inform prerelease marketing decisions. This work represents a significant step forward for the field of consumer neuroscience by confirming the value of EEG-derived metrics in predicting marketing-relevant outcome measures."
+ },
+ {
+  "query": "Impact of social media posts' characteristics on movie performance prior to release: an explainable machine learning approach",
+  "title": "Impact of social media posts\u2019 characteristics on movie performance prior to release: an explainable machine learning approach",
+  "year": 2024,
+  "venue": "Electronic Commerce Research",
+  "doi": "https://doi.org/10.1007/s10660-024-09852-3",
+  "oa_url": null,
+  "cited": 21,
+  "abstract": ""
+ },
+ {
+  "query": "Identifying factors influencing box-office success of motion pictures with XAI",
+  "title": "Identifying Factors Influencing Box-Office Success of Motion Pictures with XAI",
+  "year": 2025,
+  "venue": "Journal of Computer Information Systems",
+  "doi": "https://doi.org/10.1080/08874417.2025.2579532",
+  "oa_url": null,
+  "cited": 6,
+  "abstract": "The film industry, a multi-billion-dollar sector, faces persistent uncertainty in predicting box-office success. Despite advances in machine learning (ML), existing models often lack transparency and fail to incorporate dynamic audience feedback. This study proposes an explainable artificial intelligence (XAI)-powered decision support framework to identify and interpret the risk factors influencing movie profitability. Using data from YouTube Trailer Reviews, BoxOfficeMojo, IMDb, and TMDb, the framework integrates ML algorithms with three complementary XAI tools, Permutation Feature Importance (PFI), Feature Importance Ranking Measure (FIRM), and SHapley Additive exPlanations (SHAP), to balance predictive accuracy with interpretability. This approach enhances stakeholders\u2019 trust in AI-driven predictions by providing both global and local explanations for model outcomes. Results reveal that financial factors and audience sentiment are key determinants of profitability, and integrating social media text significantly improves forecasting precision. Beyond the film industry, the proposed framework offers a transferable model for data-driven decision-making in other sectors such as e-commerce and streaming services, where consumer engagement and sentiment are critical success factors. This study contributes to Sustainable Development Goal by promoting transparent and responsible use of AI for innovation and risk reduction in creative industries."
+ },
+ {
+  "query": "Predicting Box Office Success: A Transformer-Based Multi-Modal Approach",
+  "title": "Predicting Box Office Success: A Transformer-Based Multi-Modal Approach",
+  "year": 2025,
+  "venue": "International Conference on Sentiment Analysis and Deep Learning (ICSADL)",
+  "doi": "https://doi.org/10.1109/icsadl65848.2025.10933041",
+  "oa_url": null,
+  "cited": 11,
+  "abstract": "This research presents a Transformer-based multi-modal architecture for predicting box office revenue by integrating diverse data sources: text, visuals, and numerical features. The proposed framework leverages RoBERTa for textual data such as movie descriptions, reviews, and scripts, Vision Transformers (ViT) for visual data including posters and trailers, and MLPs for numerical data like budget, genre, and actor popularity. A cross-attention mechanism is employed to fuse multi-modal embeddings, enabling comprehensive analysis and accurate predictions. The model is trained using PyTorch, optimized with AdamW, and enhanced by data augmentation and TPUs for efficiency. Performance is evaluated using metrics like MAE, RMSE, and R2. Deployment on AWS via FastAPI ensures scalable access, with SHAP explainability providing insights into model decisions. This system offers a robust and interpretable solution for predicting box office performance, catering to the evolving needs of the entertainment industry."
+ },
+ {
+  "query": "Foreignness as a double-edged sword for internationalizing cultural goods",
+  "title": "Foreignness as a double-edged sword for internationalizing cultural goods: deep learning\u2013based semiotic analysis of Hollywood movies in China",
+  "year": 2025,
+  "venue": "Journal of International Business Studies",
+  "doi": "https://doi.org/10.1057/s41267-024-00762-y",
+  "oa_url": null,
+  "cited": 14,
+  "abstract": ""
+ },
+ {
+  "query": "Predicting Box Office Success Using AI and Machine Learning: A Pre-Release Data-Driven Approach",
+  "title": "Predicting Box Office Success Using AI and Machine Learning : A Pre-Release Data-Driven Approach",
+  "year": 2025,
+  "venue": "Information Systems Review",
+  "doi": "https://doi.org/10.14329/isr.2025.27.1.179",
+  "oa_url": null,
+  "cited": 0,
+  "abstract": "\ubcf8 \uc5f0\uad6c\ub294 \uc601\ud654 \uac1c\ubd09 \uc804 \ud65c\uc6a9 \uac00\ub2a5\ud55c \uc815\uc801 \ub370\uc774\ud130\ub97c \uae30\ubc18\uc73c\ub85c AI \ubc0f \uae30\uacc4 \ud559\uc2b5(Machine Learning, ML) \uae30\ubc95\uc744 \ud65c\uc6a9\ud55c \uc601\ud654 \ud765\ud589 \uc608\uce21 \ubaa8\ub378\uc744 \uc81c\uc548\ud558\uace0, \uc774\ub97c \uae30\uc874 \ubca0\uc774\uc2a4\ub77c\uc778 \ubaa8\ub378\uacfc \ube44\uad50\ud558\uc5ec \uc131\ub2a5\uc744 \ud3c9\uac00\ud558\uc600\ub2e4. 2013\ub144\ubd80\ud130 2024\ub144\uae4c\uc9c0 \uc218\uc9d1\ub41c KOBIS \ub370\uc774\ud130\ub97c \ud65c\uc6a9\ud558\uc5ec \ubc30\uc6b0, \uac10\ub3c5, \ubc30\uae09\uc0ac, \uc7a5\ub974\ubcc4 \uae30\uc220 \ud1b5\uacc4\uc640 \uc0c1\ud638\uc791\uc6a9 \ud30c\uc0dd\ubcc0\uc218\ub97c \uc0dd\uc131\ud558\uc600\uc73c\uba70, RFECV(Recursive Feature Elimination with Cross- Validation)\ub97c \ud1b5\ud574 \uc8fc\uc694 \ubcc0\uc218\ub97c \uc120\ubcc4\ud558\uc600\ub2e4. \ub610\ud55c, AutoML \uae30\ubc95\uc744 \uc801\uc6a9\ud558\uc5ec \ub370\uc774\ud130\uc14b\uc5d0 \ucd5c\uc801\ud654\ub41c \ubaa8\ub378\uc744 \ud559\uc2b5\ud558\uace0, \ub124\uc774\ubc84 \uac80\uc0c9\uc5b4 \ud2b8\ub80c\ub4dc \ub370\uc774\ud130\ub97c \ucd94\uac00\uc801\uc73c\ub85c \ubc18\uc601\ud558\uc5ec \uc608\uce21 \uc131\ub2a5\uc744 \ud5a5\uc0c1\uc2dc\ucf30\ub2e4. \uc2e4\ud5d8 \uacb0\uacfc, \ucd5c\uc885 \uc81c\uc548\ubaa8\ub378\uc740 \ubca0\uc774\uc2a4\ub77c\uc778 \ubaa8\ub378 \ubc0f \uae30\uc874 \uc5f0\uad6c\ubaa8\ub378\uc744 \ub6f0\uc5b4\ub118\ub294 \uc131\ub2a5\uc744 \ubcf4\uc600\uc73c\uba70, F1-Macro \ubc0f AHPR-Bingo\ub97c \ud65c\uc6a9\ud55c \ud3c9\uac00 \ucc99\ub3c4\uc5d0\uc11c \ub192\uc740 \uc815\ud655\ub3c4\ub97c \uae30\ub85d\ud558\uc600\ub2e4. \ud2b9\ud788, \uc0c1\ud638\uc791\uc6a9 \ud30c\uc0dd\ubcc0\uc218\ub294 \ubaa8\ub378 \uc131\ub2a5 \uac1c\uc120\uc5d0 \uae30\uc5ec\ud558\ub294 \uc8fc\uc694 \ubcc0\uc218\ub85c \ub098\ud0c0\ub0ac\uc73c\uba70, \uc815\uc801 \ub370\uc774\ud130\ub97c \ud65c\uc6a9\ud55c \uc608\uce21 \ubaa8\ub378\uc774 \uc601\ud654 \uc0b0\uc5c5 \ub0b4 \uc758\uc0ac\uacb0\uc815 \uacfc\uc815\uc5d0\uc11c \uc720\uc758\ubbf8\ud55c \ub3c4\uad6c\ub85c \uc791\uc6a9\ud560 \uc218 \uc788\uc74c\uc744 \uc785\uc99d\ud558\uc600\ub2e4. \ubcf8 \uc5f0\uad6c\ub294 \uc815\uc801 \ub370\uc774\ud130\ub9cc\uc744 \ud65c\uc6a9\ud55c \uc601\ud654 \ud765\ud589 \uc608\uce21 \ubaa8\ub378\uc744 \uc81c\uc548\ud568\uc73c\ub85c\uc368 \ud559\uc220\uc801 \ubc0f \uc2e4\ubb34\uc801 \uae30\uc5ec\ub97c \uc81c\uacf5\ud55c\ub2e4. \uc5f0\uad6c \uacb0\uacfc\ub294 \uc601\ud654 \uc81c\uc791\uc0ac\uc640 \ubc30\uae09\uc0ac\uac00 \uac1c\ubd09 \uc804 \uc804\ub7b5\uc801 \uc758\uc0ac\uacb0\uc815\uc744 \uc9c0\uc6d0\ud558\ub294 \ub370 \uc720\uc6a9\ud55c \ud504\ub808\uc784\uc6cc\ud06c\ub97c \uc81c\uacf5\ud558\uba70, \ud5a5\ud6c4 \uc5f0\uad6c\ub294 \ub3d9\uc801 \ub370\uc774\ud130\ub97c \ud3ec\ud568\ud55c \ud655\uc7a5\ub41c \ubaa8\ub378 \uac1c\ubc1c \ubc0f \ub2e4\uc591\ud55c \ub370\uc774\ud130\uc14b \uc801\uc6a9\uc744 \ud1b5\ud574 \ubcf8 \uc5f0\uad6c\ub97c \ubcf4\uc644\ud560 \uc218 \uc788\uc744 \uac83\uc73c\ub85c \uae30\ub300\ub41c\ub2e4."
+ },
+ {
+  "query": "Artificial intelligence as a collaborative tool for script development",
+  "title": "Artificial intelligence as a collaborative tool for script development",
+  "year": 2025,
+  "venue": "Media Practice and Education",
+  "doi": "https://doi.org/10.1080/25741136.2025.2454074",
+  "oa_url": "https://doi.org/10.1080/25741136.2025.2454074",
+  "cited": 27,
+  "abstract": "In early 2023, as the release of Artificial Intelligence (AI) tools such as ChatGPT became more widespread, concerns arose in the higher education sector regarding how students might use generative AI (gen-AI), not only for writing critical essays, but for producing creative works. Multiple gen-AI tools appeared specifically targeting the application to writing screenplays. This prompted the question: what are the ethical and pedagogical implications of integrating gen-AI within the context of teaching and learning screenwriting within the academy? The research design for this project applied a practice-based approach to script development, embedding critical reflection on the iterative process of engaging with gen-AI to write a short screenplay. The gen-AI was also prompted to self-critique the story it generated. The research identified ethical concerns regarding equitable access to technology, the potential for bias and theft of works used to train the AI. The study also found that engaging with gen-AI privileged analytical thinking over emotional engagement with the creative process. The findings suggest that creative confidence and an awareness of one\u2019s own creative process are critical to effectively engage with gen-AI."
+ },
+ {
+  "query": "XGBoost-Based Prediction of Movie Box Office Using Film Studio Strategy Features",
+  "title": "XGBoost-Based Prediction of Movie Box Office Using Film Studio Strategy Features",
+  "year": 2026,
+  "venue": "International Conference on Digital Society and Intelligent Computing",
+  "doi": "https://doi.org/10.1145/3838323.3838362",
+  "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3838323.3838362?download=true",
+  "cited": 0,
+  "abstract": "Movie box-office performance remains difficult to estimate because film revenue depends on release timing, distributor capacity, creative labor, studio resources, and audience response. Linear specifications provide useful evidence on selected determinants, but they are less suited to nonlinear interactions among film-market variables. This study develops an XGBoost-based regression framework for predicting Chinese movie box-office revenue from film and studio strategy features. The analysis uses 324 film observations covering 232 unique studios and 130 unique distributors. The final analytical sample provides 72 numeric predictors after preprocessing. Log-transformed box-office revenue is used as the target variable, and XGBoost is compared with linear regression, ridge regression, lasso regression, random forest, extra trees, gradient boosting, and histogram gradient boosting under five-fold cross-validation and an independent test split. XGBoost obtains a test R\u00b2 of 0.802, a mean absolute error of 1.270, and a root mean squared error of 1.628. Feature-importance analysis identifies distributor historical box office, release period, lead actor commercial influence, screenwriter commercial performance, studio collaboration, and studio historical box office as the main predictors. The results indicate that film studio strategy should be evaluated as a resource configuration embedded in distribution capacity and release conditions. The model offers practical evidence for release planning, partner selection, and resource allocation under competitive uncertainty."
+ },
+ {
+  "query": "Temporal Modelling for Movie Success Prediction: A Comparative Study",
+  "title": "Deep temporal CNN-BiLSTM method for predicting movie success from social media reviews",
+  "year": 2026,
+  "venue": "Multimedia Tools and Applications",
+  "doi": "https://doi.org/10.1007/s11042-026-21386-4",
+  "oa_url": null,
+  "cited": 1,
+  "abstract": ""
+ },
+ {
+  "query": "Big data meets the big screen: a comprehensive machine learning study about the movie industry-quantitative analysis of factors driving movie sequel success",
+  "title": "Big data meets the big screen: a comprehensive machine learning study about the movie industry-quantitative analysis of factors driving movie sequel success: a predictive modeling approach",
+  "year": 2024,
+  "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+  "doi": null,
+  "oa_url": "http://hdl.handle.net/10362/203864",
+  "cited": 0,
+  "abstract": "This thesis investigates factors influencing movie success using machine learning and deep learning techniques. Traditional machine learning methods analyze key determinants of box office performance, such as audience and critic ratings, release timing, and sequel dynamics. Deep learning approaches, including Natural Language Processing and Time Series Classification, examine patterns in sequential movie data. By integrating diverse data sources and predictive modeling techniques across the movie lifecycle, this study provides a comprehensive perspective on audience engagement and market dynamics. The findings advance academic understanding of the topic and offer actionable recommendations for industry stakeholders aiming to optimize performance."
+ },
+ {
+  "query": "Two information aggregation mechanisms for predicting the opening weekend box office revenues of films: Boxoffice prophecy and guess of guesses",
+  "title": "Two information aggregation mechanisms for predicting the opening weekend box office revenues of films: Boxoffice Prophecy and Guess of Guesses",
+  "year": 2017,
+  "venue": "Economic Theory",
+  "doi": "https://doi.org/10.1007/s00199-017-1036-1",
+  "oa_url": "https://doi.org/10.7907/bgxee-k1z71",
+  "cited": 22,
+  "abstract": ""
+ }
+]

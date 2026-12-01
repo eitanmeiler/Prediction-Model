@@ -1,0 +1,11 @@
+You are reviewing an academic paper for a research project that forecasts US opening-weekend box office one week before release, using only free public data (franchise history, distributor, cast/director track records, competition, market level, theater count, Wikipedia page views, Google Trends). Forecasts are pre-registered and locked in git before release; benchmarks are Boxoffice Pro (industry) and Polymarket bracket prices. Known weakness: the model badly under-forecasts very large openings (median actual/forecast 1.76 for $100M+ films) because it lacks presale information.
+
+Read the paper text below and write concise structured notes in markdown with these exact headings:
+## Citation (authors, year, venue as stated in the text)
+## Question and data (what is predicted, which market/country, years, sample size, prediction timing: pre- or post-release)
+## Method
+## Main results (quote the key numbers EXACTLY as stated in the paper; if a number is not in the text, do not invent one)
+## Validation quality (is the test out-of-sample in time? any leakage risk, e.g. post-release features? random vs temporal split?)
+## Limitations (stated by authors, plus any you see)
+## What our project could apply (concrete, specific; or "nothing" if not applicable)
+Keep it under 450 words. Do not invent numbers, authors or venues.

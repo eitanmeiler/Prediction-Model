@@ -17,3 +17,5 @@ catboost_info/
 .venv
 data/cache
 data/trends/history_run.log
+research/lit2025/pdf/
+research/lit2025/txt/
