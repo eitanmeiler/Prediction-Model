@@ -260,7 +260,9 @@ def main():
         pos = [x for r in rows for x in r["positions"] if x["pnl"] is not None]
         mean = lambda k: None if not sc else round(sum(r["rps"][k] for r in sc) / len(sc), 3)
         return {"films_scored": len(sc), "mean_rps": {"ours": mean("ours"), "v3": mean("v3"), "market": mean("market")},
-                "paper_positions": len(pos), "paper_pnl": round(sum(x["pnl"] for x in pos), 2)}
+                "paper_positions": len(pos), "paper_pnl": round(sum(x["pnl"] for x in pos), 2),
+                "paper_largest_win": None if not pos else round(max(x["pnl"] for x in pos), 2),
+                "paper_pnl_without_largest_win": None if not pos else round(sum(x["pnl"] for x in pos) - max(x["pnl"] for x in pos), 2)}
     summary["amendment11"] = {"since": "2026-12-04", "live": a11_sum(live11), "retro": a11_sum(retro11),
                               "note": "Pre-registered 2026-11-30. Polymarket opening-weekend brackets snapshotted before release. "
                                       "RPS = ranked probability score (lower is better). Paper ledger: fixed rule, notional $100 "
