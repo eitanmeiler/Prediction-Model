@@ -1,0 +1,14 @@
+Write ONE academic paragraph (220-300 words) for the literature-review section of a research paper on forecasting US opening-weekend box office. Formal, precise, no hype words ("accurate", "robust", "novel", "superior"). Use ONLY the verified facts below; do not add any study, number, or claim that is not listed. Cite as (Author Year).
+
+Part 1 - limitations present in recent box office prediction research:
+- Leukel, Liu & Sugumaran (2026), a pre-registered review of 46 machine-learning box office studies: 87% of abstracts report no performance metric; 43% use strong or leading words without supporting numbers; one study claims a MAPE of 4.1%.
+- Chao, Kim & Li (2026), 35,794 films 1920-2022: training and test sets drawn by stratified random sampling across all years (not time-ordered); even this large multimodal model's mean absolute percentage error is about 57% for films grossing $100M-$1B and about 52% above $1B.
+- Wu, Sun & Zhang (2025): random 17:3 split; report MAPE of 4.59% alongside an MAE of 0.70 on log-transformed revenue, i.e. a small percentage computed on the log scale.
+- Gerber (2025): headline accuracy computed from predictions made after the actual opening day is known; competition between films not modelled. (It does test on the most recent films.)
+- Boksem et al. (2025): costly neural (EEG) measures add modest out-of-sample signal over basic film characteristics (adjusted R-squared .53 to .57).
+- Court, Gillen, McKenzie & Plott (2018): prediction markets produced probability distributions close to outcomes, but with 77 films, student participants, Australia.
+- Walkup, Cobbs & Jensen (2026): Polymarket odds used as a measure of expectations for one film; the market was thin.
+- Chao, AnQi & Ma (2026): the most accurate model and the most useful model for a business decision differed in 22 of 30 validation folds.
+- General pattern: total gross rather than opening weekend; no comparison with industry forecasts; models rarely locked before outcomes are known.
+
+Part 2 - how the present study addresses these: forecasts of the opening weekend are made 1-3 days before release from free public data and committed to a public git repository before release (timestamped, never edited); evaluation uses a rolling quarterly backtest with no future information (2017-2025) plus live out-of-sample films; every forecast is compared with the industry benchmark (Boxoffice Pro) and with prediction-market prices (Polymarket), scored with a proper probability score; all changes are pre-registered as dated amendments before testing; errors are reported as median absolute percentage error on dollars with confidence intervals. End with one honest sentence: the live sample is small and free data does not capture presales, so the study measures rather than eliminates the gap on the largest releases.
