@@ -24,6 +24,7 @@ FINAL = {"sunday_estimate", "bom_actual"}
 V2_FACTOR = 1.37  # must match models/forecast_live.py (Amendment 7)
 V3_B, V3_HINGE_M = 0.126, 25.0  # must match models/forecast_live.py (Amendment 9)
 A9_START = "2026-11-25"  # Amendment 9: v3 is scored from these openings on (earlier films: retro)
+AMENDMENTS_SHOWN_FROM = 10  # site lists only the newest published batch of amendments
 A7_START = "2026-11-11"  # Amendment 7: v2 and Combined are locked and scored from these openings on
 A8_START = "2026-11-18"  # Amendment 8: equal-width range test; clean set starts with these openings
 SIDE_CASES = {"Wild Horse Nine"}  # limited releases, outside the model's population (HYPOTHESES.md): shown, not scored
@@ -268,7 +269,9 @@ def main():
                                       "RPS = ranked probability score (lower is better). Paper ledger: fixed rule, notional $100 "
                                       "positions, never real money; no edge is claimed below 30 positions. Retro = this season's "
                                       "earlier films, illustration only."}
-    summary["amendments"] = [
+    # Full history stays in HYPOTHESES.md. The site lists only the newest published batch:
+    # when a new batch goes live, set AMENDMENTS_SHOWN_FROM to its first number.
+    all_amendments = [
         {"n": 7, "date": "2026-11-08", "title": "Non-English event films (v2) and a Combined forecast with Hollywood", "status": "live"},
         {"n": 8, "date": "2026-11-17", "title": "A fair scorecard: equal-width ranges", "status": "live"},
         {"n": 9, "date": "2026-11-23", "title": "Big-film correction (v3)", "status": "live"},
@@ -277,6 +280,7 @@ def main():
         {"n": 11, "date": "2026-11-30", "title": "Prediction markets as a third benchmark, probability scoring, paper ledger", "status": "live from Dec 4"},
         {"n": 12, "date": "2026-11-30", "title": "Evaluation and reporting standards from the 2025-26 literature", "status": "adopted; measurements pending"},
     ]
+    summary["amendments"] = [a for a in all_amendments if a["n"] >= AMENDMENTS_SHOWN_FROM]
     out = {
         "project": "Opening Night: what predicts a box office opening now?",
         "author": "Eitan Meiler",
