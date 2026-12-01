@@ -70,6 +70,36 @@ def miss(actual, forecast):
     return None if actual is None or forecast in (None, 0) else round(abs(actual / forecast - 1) * 100, 1)
 
 
+def market_for(title, release_date):
+    """Amendment 11: latest pre-release Polymarket snapshot for a film -> implied midpoint and brackets (or None)."""
+    import glob, math, re as _re
+    slug = _re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_")
+    rd = str(release_date)[:10].replace("-", "")
+    snaps = [x for x in sorted(glob.glob(str(ROOT / f"live_season/markets/{rd}_{slug}_*.json")))
+             if json.load(open(x))["snapshot_utc"][:8] < rd]
+    if not snaps:
+        return None
+    s = json.load(open(snaps[-1]))
+    m = s.get("market")
+    if not m:
+        return {"available": False, "snapshot_utc": s["snapshot_utc"]}
+    br = m["brackets"]
+    tot = sum(b["mid"] or 0 for b in br) or 1
+    probs = [(b["mid"] or 0) / tot for b in br]
+    # implied median: interpolate on the log scale within the bracket; open top bracket treated as low x 1.25
+    cum, mid = 0.0, None
+    for b, q in zip(br, probs):
+        lo, hi = max(b["low_m"], 0.5), (b["high_m"] or b["low_m"] * 1.25)
+        if cum + q >= 0.5 and q > 0:
+            f = (0.5 - cum) / q
+            mid = math.exp(math.log(lo) + f * (math.log(hi) - math.log(lo)))
+            break
+        cum += q
+    return {"available": True, "source": "Polymarket", "snapshot_utc": s["snapshot_utc"], "volume": round(m["volume"]),
+            "implied_mid_m": num(mid), "brackets": [{"label": b["label"], "p": round(q, 3)} for b, q in zip(br, probs)],
+            "tradable_for_ledger": m["volume"] >= 10_000}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
@@ -165,6 +195,10 @@ def main():
                               "ours": {"forecast_m": num(r.forecast_m), "low_m": num(r.lo80_m), "high_m": num(r.hi80_m),
                                        "model": r.primary_model}})
 
+    for f in films:  # Amendment 11 market snapshot, where one was taken before release
+        mk = market_for(f["title"], f["release_date"])
+        if mk:
+            f["market"] = mk
     films.sort(key=lambda f: (f["release_date"], f["title"]))
     g = [f for f in films if f["status"] == "graded" and not f.get("side_case")]
     gh = [f for f in g if f["grade"]["hollywood_miss_pct"] is not None]
@@ -217,6 +251,29 @@ def main():
         "note": "Pre-registered 2026-11-17 (HYPOTHESES.md Amendment 8). Equal-width test: our forecast given "
                 "Hollywood's range width. Films before Nov 18 are retro, outside the clean totals.",
     }
+    def load_json(path):
+        q = ROOT / path
+        return json.load(open(q)) if q.exists() else None
+    live11, retro11 = load_json("live_season/markets/scored.json") or [], load_json("live_season/markets/scored_retro.json") or []
+    def a11_sum(rows):
+        sc = [r for r in rows if "rps" in r]
+        pos = [x for r in rows for x in r["positions"] if x["pnl"] is not None]
+        mean = lambda k: None if not sc else round(sum(r["rps"][k] for r in sc) / len(sc), 3)
+        return {"films_scored": len(sc), "mean_rps": {"ours": mean("ours"), "v3": mean("v3"), "market": mean("market")},
+                "paper_positions": len(pos), "paper_pnl": round(sum(x["pnl"] for x in pos), 2)}
+    summary["amendment11"] = {"since": "2026-12-04", "live": a11_sum(live11), "retro": a11_sum(retro11),
+                              "note": "Pre-registered 2026-11-30. Polymarket opening-weekend brackets snapshotted before release. "
+                                      "RPS = ranked probability score (lower is better). Paper ledger: fixed rule, notional $100 "
+                                      "positions, never real money; no edge is claimed below 30 positions. Retro = this season's "
+                                      "earlier films, illustration only."}
+    summary["amendments"] = [
+        {"n": 7, "date": "2026-11-08", "title": "Non-English event films (v2) and a Combined forecast with Hollywood", "status": "live"},
+        {"n": 8, "date": "2026-11-17", "title": "A fair scorecard: equal-width ranges", "status": "live"},
+        {"n": 9, "date": "2026-11-23", "title": "Big-film correction (v3)", "status": "live"},
+        {"n": 10, "date": "2026-11-25", "title": "Google Trends test for big films", "status": "backtest running"},
+        {"n": 11, "date": "2026-11-30", "title": "Prediction markets as a third benchmark, probability scoring, paper ledger", "status": "live from Dec 4"},
+        {"n": 12, "date": "2026-11-30", "title": "Evaluation and reporting standards from the 2025-26 literature", "status": "adopted; measurements pending"},
+    ]
     out = {
         "project": "Opening Night: what predicts a box office opening now?",
         "author": "Eitan Meiler",
@@ -230,6 +287,8 @@ def main():
             "provisional": "Graded on a Saturday projection; updated when Sunday estimates or final numbers arrive.",
             "v2": "v1 x 1.37 for non-English films opening in 2,000+ theaters (a blind spot found in the backtest); otherwise equal to v1.",
             "v3": "v1 stretched upward above $25M (x1.07 at $44M, x1.19 at $100M; unchanged below $25M), because the model under-forecasts big openings.",
+            "market": "Polymarket's opening-weekend bracket prices, read before release; implied_mid_m is the market's median. Read-only: this study never trades.",
+            "rps": "Ranked probability score over the brackets: how much probability a forecast put near the actual result. Lower is better.",
             "combined": "Geometric mean of our v1 forecast and Hollywood's midpoint; tests whether the two carry different information.",
             "matched": "Our forecast given Hollywood's range width (same high/low ratio), so 'inside the range' compares aim, not width.",
             "gap_ratio": "Our median miss divided by Hollywood's: how far free public data is from paid tracking (1.0 = level).",
