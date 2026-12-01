@@ -270,7 +270,7 @@ def main():
         {"n": 7, "date": "2026-11-08", "title": "Non-English event films (v2) and a Combined forecast with Hollywood", "status": "live"},
         {"n": 8, "date": "2026-11-17", "title": "A fair scorecard: equal-width ranges", "status": "live"},
         {"n": 9, "date": "2026-11-23", "title": "Big-film correction (v3)", "status": "live"},
-        {"n": 10, "date": "2026-11-25", "title": "Google Trends test for big films", "status": "backtest running"},
+        {"n": 10, "date": "2026-11-25", "title": "Google Trends test for big films", "status": "failed its pre-registered test (2026-11-30); not used"},
         {"n": 11, "date": "2026-11-30", "title": "Prediction markets as a third benchmark, probability scoring, paper ledger", "status": "live from Dec 4"},
         {"n": 12, "date": "2026-11-30", "title": "Evaluation and reporting standards from the 2025-26 literature", "status": "adopted; measurements pending"},
     ]
