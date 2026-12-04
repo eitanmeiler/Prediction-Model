@@ -1,107 +1,538 @@
 {
- "_note": "Upcoming wide releases to forecast. Distributors use Box Office Mojo's names. Fill open_theaters when the count is announced (usually the Wednesday before opening) to unlock the T-7 forecast. Dates/distributors from Wikipedia 'List of American films of 2026' (2026-10-12); check before freezing a forecast.",
- "films": [
-  {
-   "title": "Clayface",
-   "release_date": "2026-10-23",
-   "distributor": "Warner Bros."
-  },
-  {
-   "title": "Klara and the Sun",
-   "release_date": "2026-10-23",
-   "distributor": "Sony Pictures Releasing"
-  },
-  {
-   "title": "Wildwood",
-   "release_date": "2026-10-23",
-   "distributor": "Fathom Events"
-  },
-  {
-   "title": "The Cat in the Hat",
-   "release_date": "2026-11-06",
-   "distributor": "Warner Bros.",
-   "open_theaters": 4000
-  },
-  {
-   "title": "I Play Rocky",
-   "release_date": "2026-11-20",
-   "distributor": "Amazon MGM Studios"
-  },
-  {
-   "title": "Wild Horse Nine",
-   "release_date": "2026-11-06",
-   "distributor": "Searchlight Pictures"
-  },
-  {
-   "title": "Godzilla Minus Zero",
-   "release_date": "2026-11-06",
-   "distributor": "GKIDS",
-   "open_theaters": 3254
-  },
-  {
-   "title": "Ghost Soldier",
-   "release_date": "2026-11-11",
-   "distributor": "Sony Pictures Releasing"
-  },
-  {
-   "title": "Ebenezer",
-   "release_date": "2026-11-13",
-   "distributor": "Paramount Pictures",
-   "open_theaters": 3500
-  },
-  {
-   "title": "How to Rob a Bank",
-   "release_date": "2026-11-13",
-   "distributor": "Amazon MGM Studios"
-  },
-  {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "release_date": "2026-11-20",
-   "distributor": "Lionsgate",
-   "open_theaters": 3900
-  },
-  {
-   "title": "Focker-in-Law",
-   "release_date": "2026-11-25",
-   "distributor": "Universal Pictures",
-   "open_theaters": 3500
-  },
-  {
-   "title": "Hexed",
-   "release_date": "2026-11-25",
-   "distributor": "Walt Disney Studios Motion Pictures",
-   "open_theaters": 3500
-  },
-  {
-   "title": "Violent Night 2",
-   "release_date": "2026-12-04",
-   "distributor": "Universal Pictures",
-   "open_theaters": 3000
-  },
-  {
-   "title": "Avengers: Doomsday",
-   "release_date": "2026-12-18",
-   "distributor": "Walt Disney Studios Motion Pictures"
-  },
-  {
-   "title": "Dune: Part Three",
-   "release_date": "2026-12-18",
-   "distributor": "Warner Bros."
-  },
-  {
-   "title": "The Angry Birds Movie 3",
-   "release_date": "2026-12-23",
-   "distributor": "Paramount Pictures"
-  },
-  {
-   "title": "Jumanji: Open World",
-   "release_date": "2026-12-25",
-   "distributor": "Sony Pictures Releasing"
-  },
-  {
-   "title": "Werwulf",
-   "release_date": "2026-12-25",
-   "distributor": "Focus Features"
-  }
- ]
+  "_note": "Upcoming wide releases to forecast. Distributors use Box Office Mojo's names. Fill open_theaters when the count is announced (usually the Wednesday before opening) to unlock the T-7 forecast. Dates/distributors from Wikipedia 'List of American films of 2026' (2026-10-12); check before freezing a forecast.",
+  "films": [
+    {
+      "title": "Clayface",
+      "release_date": "2026-10-23",
+      "distributor": "Warner Bros."
+    },
+    {
+      "title": "Klara and the Sun",
+      "release_date": "2026-10-23",
+      "distributor": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Wildwood",
+      "release_date": "2026-10-23",
+      "distributor": "Fathom Events"
+    },
+    {
+      "title": "The Cat in the Hat",
+      "release_date": "2026-11-06",
+      "distributor": "Warner Bros.",
+      "open_theaters": 4000
+    },
+    {
+      "title": "Wild Horse Nine",
+      "release_date": "2026-11-06",
+      "distributor": "Searchlight Pictures"
+    },
+    {
+      "title": "Godzilla Minus Zero",
+      "release_date": "2026-11-06",
+      "distributor": "GKIDS",
+      "open_theaters": 3254
+    },
+    {
+      "title": "Ghost Soldier",
+      "release_date": "2026-11-11",
+      "distributor": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Ebenezer",
+      "release_date": "2026-11-13",
+      "distributor": "Paramount Pictures",
+      "open_theaters": 3500
+    },
+    {
+      "title": "How to Rob a Bank",
+      "release_date": "2026-11-13",
+      "distributor": "Amazon MGM Studios"
+    },
+    {
+      "title": "I Play Rocky",
+      "release_date": "2026-11-20",
+      "distributor": "Amazon MGM Studios"
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "release_date": "2026-11-20",
+      "distributor": "Lionsgate",
+      "open_theaters": 3900
+    },
+    {
+      "title": "Focker-in-Law",
+      "release_date": "2026-11-25",
+      "distributor": "Universal Pictures",
+      "open_theaters": 3500
+    },
+    {
+      "title": "Hexed",
+      "release_date": "2026-11-25",
+      "distributor": "Walt Disney Studios Motion Pictures",
+      "open_theaters": 3500
+    },
+    {
+      "title": "Tangles",
+      "release_date": "2026-11-27",
+      "distributor": "Independent Film Company",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "The Holiday Hitman",
+      "release_date": "2026-11-30",
+      "distributor": "Saban Films",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "Violent Night 2",
+      "release_date": "2026-12-04",
+      "distributor": "Universal Pictures",
+      "open_theaters": 3000
+    },
+    {
+      "title": "Behemoth!",
+      "release_date": "2026-12-04",
+      "distributor": "Searchlight Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "Above the Below",
+      "release_date": "2026-12-04",
+      "distributor": "Lionsgate",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "The Gallerist",
+      "release_date": "2026-12-04",
+      "distributor": "Roadside Attractions",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "November 1963",
+      "release_date": "2026-12-04",
+      "distributor": "Ketchup Entertainment",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "Eternal Return",
+      "release_date": "2026-12-04",
+      "distributor": "Quiver Distribution",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "Flavia",
+      "release_date": "2026-12-04",
+      "distributor": "Magenta Light Studios",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "The Friend's House Is Here",
+      "release_date": "2026-12-04",
+      "distributor": "Greenwich Entertainment",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "Games We Play",
+      "release_date": "2026-12-04",
+      "distributor": "Blue Fox Entertainment",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "The Patient",
+      "release_date": "2026-12-04",
+      "distributor": "Buffalo 8 / BondIt Media Capital",
+      "source": "wikipedia",
+      "added": "2026-12-04",
+      "missed": true
+    },
+    {
+      "title": "The Debut",
+      "release_date": "2026-12-11",
+      "distributor": "A24",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Zero A. D.: The Birth of Christ",
+      "release_date": "2026-12-11",
+      "distributor": "Angel Studios",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Killing Castro",
+      "release_date": "2026-12-11",
+      "distributor": "Lionsgate",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Clarissa",
+      "release_date": "2026-12-11",
+      "distributor": "Neon",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Bedford Park",
+      "release_date": "2026-12-11",
+      "distributor": "Sony Pictures Classics",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "release_date": "2026-12-18",
+      "distributor": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "title": "Dune: Part Three",
+      "release_date": "2026-12-18",
+      "distributor": "Warner Bros."
+    },
+    {
+      "title": "The Angry Birds Movie 3",
+      "release_date": "2026-12-23",
+      "distributor": "Paramount Pictures"
+    },
+    {
+      "title": "Jumanji: Open World",
+      "release_date": "2026-12-25",
+      "distributor": "Sony Pictures Releasing"
+    },
+    {
+      "title": "Werwulf",
+      "release_date": "2026-12-25",
+      "distributor": "Focus Features"
+    },
+    {
+      "title": "Mr. Irrelevant",
+      "release_date": "2026-12-25",
+      "distributor": "Paramount Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Artificial",
+      "release_date": "2026-12-25",
+      "distributor": "Neon",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Hurricanna",
+      "release_date": "2027-01-08",
+      "distributor": "Magenta Light Studios",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Liberation",
+      "release_date": "2027-01-08",
+      "distributor": "Bleecker Street",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Billy Knight",
+      "release_date": "2027-01-08",
+      "distributor": "Magenta Edge Films",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Ugly Cry",
+      "release_date": "2027-01-08",
+      "distributor": "Obscured Releasing",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Children of Blood and Bone",
+      "release_date": "2027-01-15",
+      "distributor": "Paramount Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Beekeeper 2",
+      "release_date": "2027-01-15",
+      "distributor": "Amazon MGM Studios",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "River",
+      "release_date": "2027-01-15",
+      "distributor": "Universal Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "American Dollhouse",
+      "release_date": "2027-01-15",
+      "distributor": "Dark Sky Films",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Animal Friends",
+      "release_date": "2027-01-22",
+      "distributor": "Warner Bros.",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Lords of War",
+      "release_date": "2027-01-22",
+      "distributor": "Vertical",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Air Bud Returns",
+      "release_date": "2027-01-22",
+      "distributor": "Cineverse",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Third Parent",
+      "release_date": "2027-01-22",
+      "distributor": "Bleecker Street",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Panic",
+      "release_date": "2027-01-22",
+      "distributor": "The Avenue / Mooncusser Filmworks / Rabbits Black",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Imaginal Disk",
+      "release_date": "2027-01-22",
+      "distributor": "Another Video",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Rescue",
+      "release_date": "2027-01-29",
+      "distributor": "Paramount Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Slayground",
+      "release_date": "2027-01-29",
+      "distributor": "A24",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Drag",
+      "release_date": "2027-01-29",
+      "distributor": "Briarcliff Entertainment",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Visitation",
+      "release_date": "2027-01-29",
+      "distributor": "Lionsgate",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Ice Age: Boiling Point",
+      "release_date": "2027-02-05",
+      "distributor": "20th Century Studios",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Remain",
+      "release_date": "2027-02-05",
+      "distributor": "Warner Bros.",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Comeback King",
+      "release_date": "2027-02-05",
+      "distributor": "Universal Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Karōshi",
+      "release_date": "2027-02-05",
+      "distributor": "Lionsgate",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Lice",
+      "release_date": "2027-02-05",
+      "distributor": "Magenta Light Studios",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Wishful Thinking",
+      "release_date": "2027-02-12",
+      "distributor": "Sony Pictures Classics",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "CoComelon: The Movie",
+      "release_date": "2027-02-19",
+      "distributor": "Universal Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Wife & Dog",
+      "release_date": "2027-02-19",
+      "distributor": "Black Bear Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Babies",
+      "release_date": "2027-02-19",
+      "distributor": "Roadside Attractions",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Mark",
+      "release_date": "2027-02-19",
+      "distributor": "Lady Metalmark Entertainment",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Revenge of La Llorona",
+      "release_date": "2027-02-26",
+      "distributor": "Warner Bros.",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "K-Pop: The Debut",
+      "release_date": "2027-02-26",
+      "distributor": "Paramount Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Live Like That",
+      "release_date": "2027-02-26",
+      "distributor": "Affirm Films",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Gatto",
+      "release_date": "2027-03-05",
+      "distributor": "Walt Disney Studios Motion Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Thomas Crown Affair",
+      "release_date": "2027-03-05",
+      "distributor": "Amazon MGM Studios",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Bad Lieutenant: Tokyo",
+      "release_date": "2027-03-05",
+      "distributor": "Neon",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Wind of Change",
+      "release_date": "2027-03-05",
+      "distributor": "Roadside Attractions",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Exorcist: Martyrs",
+      "release_date": "2027-03-05",
+      "distributor": "Universal Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Sonic the Hedgehog 4",
+      "release_date": "2027-03-19",
+      "distributor": "Paramount Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Godzilla x Kong: Supernova",
+      "release_date": "2027-03-26",
+      "distributor": "Warner Bros.",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Day Drinker",
+      "release_date": "2027-03-26",
+      "distributor": "Lionsgate",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Saviors",
+      "release_date": "2027-03-26",
+      "distributor": "Vertical",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "The Surgeon",
+      "release_date": "2027-04-02",
+      "distributor": "Sony Pictures Releasing",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "Play House",
+      "release_date": "2027-04-02",
+      "distributor": "Focus Features",
+      "source": "wikipedia",
+      "added": "2026-12-04"
+    }
+  ]
 }

@@ -28,6 +28,8 @@ AMENDMENTS_SHOWN_FROM = 10  # site lists only the newest published batch of amen
 A7_START = "2026-11-11"  # Amendment 7: v2 and Combined are locked and scored from these openings on
 A8_START = "2026-11-18"  # Amendment 8: equal-width range test; clean set starts with these openings
 SIDE_CASES = {"Wild Horse Nine"}  # limited releases, outside the model's population (HYPOTHESES.md): shown, not scored
+# films opening in under 800 theaters that were still forecast (flag set at lock-in in tracker/upcoming.json)
+UPCOMING_SIDE = {f["title"] for f in json.load(open(Path(__file__).resolve().parent.parent / "tracker" / "upcoming.json"))["films"] if f.get("side_case")}
 
 
 def num(x, nd=1):
@@ -180,7 +182,7 @@ def main():
             f["status"] = "graded"
         else:
             f["status"] = "awaiting_results"
-        f["side_case"] = r.title in SIDE_CASES
+        f["side_case"] = r.title in SIDE_CASES or r.title in UPCOMING_SIDE
         films.append(f)
 
     # drafts for films opening in the next 14 days that are not locked yet
