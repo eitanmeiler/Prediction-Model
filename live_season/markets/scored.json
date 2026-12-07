@@ -1,1 +1,83 @@
-[]
+[
+ {
+  "title": "Violent Night 2",
+  "release_date": "2026-12-04",
+  "basis": "locked",
+  "volume": 22379.180856,
+  "forecast_m": 10.5,
+  "actual_m": 7.5,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.071,
+   "mids_ok": true,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<6m",
+    "market": 0.014,
+    "ours": 0.149,
+    "v3": 0.149
+   },
+   {
+    "label": "6m-8m",
+    "market": 0.201,
+    "ours": 0.158,
+    "v3": 0.158
+   },
+   {
+    "label": "8m-10m",
+    "market": 0.514,
+    "ours": 0.157,
+    "v3": 0.157
+   },
+   {
+    "label": "10m-12m",
+    "market": 0.196,
+    "ours": 0.134,
+    "v3": 0.134
+   },
+   {
+    "label": "12m-14m",
+    "market": 0.047,
+    "ours": 0.106,
+    "v3": 0.106
+   },
+   {
+    "label": "14m-16m",
+    "market": 0.025,
+    "ours": 0.08,
+    "v3": 0.08
+   },
+   {
+    "label": "16m+",
+    "market": 0.003,
+    "ours": 0.217,
+    "v3": 0.217
+   }
+  ],
+  "actual_bracket": "6m-8m",
+  "rps": {
+   "ours": 0.1811,
+   "v3": 0.1811,
+   "market": 0.1161
+  },
+  "log": {
+   "ours": -1.848,
+   "v3": -1.848,
+   "market": -1.605
+  },
+  "positions": [
+   {
+    "bracket": "8m-10m",
+    "side": "NO",
+    "cost": 0.49,
+    "p_ours": 0.843,
+    "won": true,
+    "pnl": 103.57
+   }
+  ]
+ }
+]
