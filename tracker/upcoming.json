@@ -179,7 +179,8 @@
       "release_date": "2026-12-11",
       "distributor": "A24",
       "source": "wikipedia",
-      "added": "2026-12-04"
+      "added": "2026-12-04",
+      "limited": true
     },
     {
       "title": "Zero A. D.: The Birth of Christ",
@@ -193,14 +194,16 @@
       "release_date": "2026-12-11",
       "distributor": "Lionsgate",
       "source": "wikipedia",
-      "added": "2026-12-04"
+      "added": "2026-12-04",
+      "limited": true
     },
     {
       "title": "Clarissa",
       "release_date": "2026-12-11",
       "distributor": "Neon",
       "source": "wikipedia",
-      "added": "2026-12-04"
+      "added": "2026-12-04",
+      "limited": true
     },
     {
       "title": "Bedford Park",
