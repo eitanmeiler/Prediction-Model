@@ -1,10 +1,10 @@
 # Amendment 11 results (pre-registered, from Dec 4 openings)
 
-Generated 2026-12-07 10:10. Rules: HYPOTHESES.md Amendment 11. Notional money only.
+Generated 2026-12-10 12:38. Rules: HYPOTHESES.md Amendment 11. Notional money only.
 
 | Film | Volume | Actual | Bracket | RPS ours | RPS v3 | RPS market | Log ours | Log market | Checks |
 |---|---|---|---|---|---|---|---|---|---|
-| Violent Night 2 | $22,379 | 7.5 | 6m-8m | 0.1811 | 0.1811 | 0.1161 | -1.848 | -1.605 | pass (mids 1.071) |
+| Violent Night 2 | $22,379 | 7.558 | 6m-8m | 0.1811 | 0.1811 | 0.1161 | -1.848 | -1.605 | pass (mids 1.071) |
 
 Mean RPS (lower is better): ours 0.1811, v3 0.1811, market 0.1161 over 1 films.
 
