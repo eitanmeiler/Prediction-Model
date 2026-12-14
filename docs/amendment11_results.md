@@ -1,6 +1,6 @@
 # Amendment 11 results (pre-registered, from Dec 4 openings)
 
-Generated 2026-12-10 12:38. Rules: HYPOTHESES.md Amendment 11. Notional money only.
+Generated 2026-12-14 12:36. Rules: HYPOTHESES.md Amendment 11. Notional money only.
 
 | Film | Volume | Actual | Bracket | RPS ours | RPS v3 | RPS market | Log ours | Log market | Checks |
 |---|---|---|---|---|---|---|---|---|---|
