@@ -40,7 +40,7 @@ def load_year(year):
         "max_theaters": money(df["Max Th"]),
         "opening": money(df["Opening"]),
         "open_theaters": money(df["Open Th"]),
-        "release_date": pd.to_datetime(df["Open"].str.strip() + f" {year}", format="%b %d %Y", errors="coerce"),
+        "release_date": pd.to_datetime(df["Open"].str.strip().str.replace(r"^[A-Z][a-z]{2}\s+(?=[A-Z])", "", regex=True) + f" {year}", format="%b %d %Y", errors="coerce"),
         "bom_estimated": df["Estimated"].str.strip().eq("true"),
     })
     return out
