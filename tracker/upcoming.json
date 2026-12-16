@@ -216,12 +216,14 @@
     {
       "title": "Avengers: Doomsday",
       "release_date": "2026-12-18",
-      "distributor": "Walt Disney Studios Motion Pictures"
+      "distributor": "Walt Disney Studios Motion Pictures",
+      "open_theaters": 4000
     },
     {
       "title": "Dune: Part Three",
       "release_date": "2026-12-18",
-      "distributor": "Warner Bros."
+      "distributor": "Warner Bros.",
+      "open_theaters": 3600
     },
     {
       "title": "The Angry Birds Movie 3",
@@ -433,6 +435,13 @@
       "distributor": "Magenta Light Studios",
       "source": "wikipedia",
       "added": "2026-12-04"
+    },
+    {
+      "title": "Red, White & Royal Wedding",
+      "release_date": "2027-02-10",
+      "distributor": "Amazon MGM Studios",
+      "source": "wikipedia",
+      "added": "2026-12-16"
     },
     {
       "title": "Wishful Thinking",

@@ -1,0 +1,171 @@
+{
+ "film_id": "20261218_dune_part_three",
+ "title": "Dune: Part Three",
+ "release_date": "2026-12-18",
+ "snapshot_utc": "20261216T165136Z",
+ "source": "Polymarket (gamma API, public)",
+ "market": {
+  "title": "\"Dune: Part Three\" Opening Weekend Box Office",
+  "slug": "dune-part-three-opening-weekend-box-office",
+  "volume": 66198.83568,
+  "taker_base_fee": 1000,
+  "fee_schedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "description": "This market will resolve according to how much \"Dune: Part Three\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve acc",
+  "brackets": [
+   {
+    "label": "<70m",
+    "low_m": 0.0,
+    "high_m": 70.0,
+    "mid": 0.039,
+    "best_bid": 0.027,
+    "best_ask": 0.051,
+    "last": 0.051,
+    "volume": 7955.095778,
+    "closed": false,
+    "token_yes": "83993177999760285679912886551132970963417221778296043994418815450639966938582"
+   },
+   {
+    "label": "70m-90m",
+    "low_m": 70.0,
+    "high_m": 90.0,
+    "mid": 0.755,
+    "best_bid": 0.74,
+    "best_ask": 0.77,
+    "last": 0.78,
+    "volume": 13509.575863,
+    "closed": false,
+    "token_yes": "93530817472539127892942962646710574902400823212453254237040451621223218426102"
+   },
+   {
+    "label": "90m-110m",
+    "low_m": 90.0,
+    "high_m": 110.0,
+    "mid": 0.185,
+    "best_bid": 0.17,
+    "best_ask": 0.2,
+    "last": 0.19,
+    "volume": 10074.625563,
+    "closed": false,
+    "token_yes": "14543967193239760111486712749957276431794491071664420733835009336573425252983"
+   },
+   {
+    "label": "110m-130m",
+    "low_m": 110.0,
+    "high_m": 130.0,
+    "mid": 0.015,
+    "best_bid": 0.013,
+    "best_ask": 0.017,
+    "last": 0.018,
+    "volume": 10607.701169,
+    "closed": false,
+    "token_yes": "55114187459868338566366995792364746289973509431734277801784272162100740704045"
+   },
+   {
+    "label": "130m+",
+    "low_m": 130.0,
+    "high_m": null,
+    "mid": 0.006,
+    "best_bid": 0.004,
+    "best_ask": 0.008,
+    "last": 0.007,
+    "volume": 24051.837307,
+    "closed": false,
+    "token_yes": "2417175721836482831870069296785235667058280339247699680358703618989690237052"
+   }
+  ]
+ },
+ "companions": [
+  {
+   "title": "\"Dune: Part Three\" Opening Weekend Box Office (Tighter Brackets)",
+   "slug": "dune-part-three-opening-weekend-box-office-tighter-brackets",
+   "volume": 20.0,
+   "taker_base_fee": 1000,
+   "fee_schedule": {
+    "exponent": 1,
+    "rate": 0.01,
+    "takerOnly": true,
+    "rebateRate": 0.25
+   },
+   "description": "This market will resolve according to how much \"Dune: Part Three\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve acc",
+   "brackets": [
+    {
+     "label": "<75m",
+     "low_m": 0.0,
+     "high_m": 75.0,
+     "mid": 0.36,
+     "best_bid": 0.04,
+     "best_ask": 0.68,
+     "last": null,
+     "volume": null,
+     "closed": false,
+     "token_yes": "1195621501162047451180903484863213281185464226070992987349641698898901729280"
+    },
+    {
+     "label": "75m-80m",
+     "low_m": 75.0,
+     "high_m": 80.0,
+     "mid": 0.435,
+     "best_bid": 0.14,
+     "best_ask": 0.73,
+     "last": null,
+     "volume": 20.0,
+     "closed": false,
+     "token_yes": "1195621501162047451180903484863213281185464226070992987349641698898901729536"
+    },
+    {
+     "label": "80m-85m",
+     "low_m": 80.0,
+     "high_m": 85.0,
+     "mid": 0.46,
+     "best_bid": 0.03,
+     "best_ask": 0.89,
+     "last": null,
+     "volume": null,
+     "closed": false,
+     "token_yes": "1195621501162047451180903484863213281185464226070992987349641698898901729792"
+    },
+    {
+     "label": "85m-90m",
+     "low_m": 85.0,
+     "high_m": 90.0,
+     "mid": 0.455,
+     "best_bid": 0.03,
+     "best_ask": 0.88,
+     "last": null,
+     "volume": null,
+     "closed": false,
+     "token_yes": "1195621501162047451180903484863213281185464226070992987349641698898901730048"
+    },
+    {
+     "label": "90m-95m",
+     "low_m": 90.0,
+     "high_m": 95.0,
+     "mid": 0.245,
+     "best_bid": 0.21,
+     "best_ask": 0.28,
+     "last": null,
+     "volume": null,
+     "closed": false,
+     "token_yes": "1195621501162047451180903484863213281185464226070992987349641698898901730304"
+    },
+    {
+     "label": "95m+",
+     "low_m": 95.0,
+     "high_m": null,
+     "mid": 0.385,
+     "best_bid": 0.05,
+     "best_ask": 0.72,
+     "last": null,
+     "volume": null,
+     "closed": false,
+     "token_yes": "1195621501162047451180903484863213281185464226070992987349641698898901730560"
+    }
+   ]
+  }
+ ]
+}

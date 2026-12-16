@@ -1,0 +1,318 @@
+{
+ "film_id": "20261218_avengers_doomsday",
+ "title": "Avengers: Doomsday",
+ "release_date": "2026-12-18",
+ "snapshot_utc": "20261216T165136Z",
+ "source": "Polymarket (gamma API, public)",
+ "market": {
+  "title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+  "slug": "avengers-doomsday-opening-weekend-box-office",
+  "volume": 1081658.783293,
+  "taker_base_fee": 1000,
+  "fee_schedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "description": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve a",
+  "brackets": [
+   {
+    "label": "<260m",
+    "low_m": 0.0,
+    "high_m": 260.0,
+    "mid": 0.005,
+    "best_bid": 0.004,
+    "best_ask": 0.006,
+    "last": 0.004,
+    "volume": 78682.592664,
+    "closed": false,
+    "token_yes": "2802989778746222422417779734967662491017765053625268466934564295475697715147"
+   },
+   {
+    "label": "260m-300m",
+    "low_m": 260.0,
+    "high_m": 300.0,
+    "mid": 0.0065,
+    "best_bid": 0.006,
+    "best_ask": 0.007,
+    "last": 0.006,
+    "volume": 87769.81366,
+    "closed": false,
+    "token_yes": "13698324594241197568544051116829308121348571517816956408091631454135052816660"
+   },
+   {
+    "label": "300m-340m",
+    "low_m": 300.0,
+    "high_m": 340.0,
+    "mid": 0.0075,
+    "best_bid": 0.006,
+    "best_ask": 0.009,
+    "last": 0.008,
+    "volume": 128207.760619,
+    "closed": false,
+    "token_yes": "68698702563655574585371657589615479497854885396312391161212529749620432788644"
+   },
+   {
+    "label": "340m-360m",
+    "low_m": 340.0,
+    "high_m": 360.0,
+    "mid": 0.028,
+    "best_bid": 0.021,
+    "best_ask": 0.035,
+    "last": 0.022,
+    "volume": 161178.749612,
+    "closed": false,
+    "token_yes": "39953842025480790894646146592458162657881200119217398850051292845520868666959"
+   },
+   {
+    "label": "360m-400m",
+    "low_m": 360.0,
+    "high_m": 400.0,
+    "mid": 0.424,
+    "best_bid": 0.406,
+    "best_ask": 0.442,
+    "last": 0.406,
+    "volume": 162073.210995,
+    "closed": false,
+    "token_yes": "114689336962149739440483450469650112987165027544910927996310946688522857184251"
+   },
+   {
+    "label": "400m+",
+    "low_m": 400.0,
+    "high_m": null,
+    "mid": 0.5475,
+    "best_bid": 0.532,
+    "best_ask": 0.563,
+    "last": 0.522,
+    "volume": 463746.655743,
+    "closed": false,
+    "token_yes": "112116352006206766111092870588824369737765090944212584698671770564111655774158"
+   }
+  ]
+ },
+ "companions": [
+  {
+   "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+   "slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
+   "volume": 783137.783652,
+   "taker_base_fee": 1000,
+   "fee_schedule": {
+    "exponent": 1,
+    "rate": 0.01,
+    "takerOnly": true,
+    "rebateRate": 0.25
+   },
+   "description": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve a",
+   "brackets": [
+    {
+     "label": "<400m",
+     "low_m": 0.0,
+     "high_m": 400.0,
+     "mid": 0.472,
+     "best_bid": 0.467,
+     "best_ask": 0.477,
+     "last": 0.477,
+     "volume": 174594.779107,
+     "closed": false,
+     "token_yes": "1336790321650000617095067980169748016963345837300421385207005774020662525952"
+    },
+    {
+     "label": "400m-415m",
+     "low_m": 400.0,
+     "high_m": 415.0,
+     "mid": 0.303,
+     "best_bid": 0.283,
+     "best_ask": 0.323,
+     "last": 0.286,
+     "volume": 75106.01373,
+     "closed": false,
+     "token_yes": "1336790321650000617095067980169748016963345837300421385207005774020662526208"
+    },
+    {
+     "label": "415m-430m",
+     "low_m": 415.0,
+     "high_m": 430.0,
+     "mid": 0.14,
+     "best_bid": 0.13,
+     "best_ask": 0.15,
+     "last": 0.14,
+     "volume": 75071.725342,
+     "closed": false,
+     "token_yes": "1336790321650000617095067980169748016963345837300421385207005774020662526464"
+    },
+    {
+     "label": "430m-445m",
+     "low_m": 430.0,
+     "high_m": 445.0,
+     "mid": 0.052,
+     "best_bid": 0.05,
+     "best_ask": 0.054,
+     "last": 0.038,
+     "volume": 65425.260915,
+     "closed": false,
+     "token_yes": "1336790321650000617095067980169748016963345837300421385207005774020662526720"
+    },
+    {
+     "label": "445m-460m",
+     "low_m": 445.0,
+     "high_m": 460.0,
+     "mid": 0.0155,
+     "best_bid": 0.011,
+     "best_ask": 0.02,
+     "last": 0.012,
+     "volume": 82868.333399,
+     "closed": false,
+     "token_yes": "1336790321650000617095067980169748016963345837300421385207005774020662526976"
+    },
+    {
+     "label": "460m-475m",
+     "low_m": 460.0,
+     "high_m": 475.0,
+     "mid": 0.019,
+     "best_bid": 0.014,
+     "best_ask": 0.024,
+     "last": 0.015,
+     "volume": 56999.709395,
+     "closed": false,
+     "token_yes": "1336790321650000617095067980169748016963345837300421385207005774020662527232"
+    },
+    {
+     "label": "475m-490m",
+     "low_m": 475.0,
+     "high_m": 490.0,
+     "mid": 0.0135,
+     "best_bid": 0.012,
+     "best_ask": 0.015,
+     "last": 0.012,
+     "volume": 34643.441623,
+     "closed": false,
+     "token_yes": "1336790321650000617095067980169748016963345837300421385207005774020662527488"
+    },
+    {
+     "label": "490m-505m",
+     "low_m": 490.0,
+     "high_m": 505.0,
+     "mid": 0.013,
+     "best_bid": 0.012,
+     "best_ask": 0.014,
+     "last": 0.014,
+     "volume": 39705.16136,
+     "closed": false,
+     "token_yes": "1336790321650000617095067980169748016963345837300421385207005774020662527744"
+    },
+    {
+     "label": "505m+",
+     "low_m": 505.0,
+     "high_m": null,
+     "mid": 0.013,
+     "best_bid": 0.008,
+     "best_ask": 0.018,
+     "last": 0.018,
+     "volume": 178723.358781,
+     "closed": false,
+     "token_yes": "1336790321650000617095067980169748016963345837300421385207005774020662528000"
+    }
+   ]
+  },
+  {
+   "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
+   "slug": "avengers-doomsday-opening-weekend-box-office-tighter-brackets",
+   "volume": 162.01,
+   "taker_base_fee": 1000,
+   "fee_schedule": {
+    "exponent": 1,
+    "rate": 0.01,
+    "takerOnly": true,
+    "rebateRate": 0.25
+   },
+   "description": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve a",
+   "brackets": [
+    {
+     "label": "<355m",
+     "low_m": 0.0,
+     "high_m": 355.0,
+     "mid": 0.125,
+     "best_bid": 0.12,
+     "best_ask": 0.13,
+     "last": null,
+     "volume": 20.0,
+     "closed": false,
+     "token_yes": "1188798982240256167316615911513322384572489881331520905506605811080810725376"
+    },
+    {
+     "label": "355m-365m",
+     "low_m": 355.0,
+     "high_m": 365.0,
+     "mid": 0.265,
+     "best_bid": 0.03,
+     "best_ask": 0.5,
+     "last": null,
+     "volume": null,
+     "closed": false,
+     "token_yes": "1188798982240256167316615911513322384572489881331520905506605811080810725632"
+    },
+    {
+     "label": "365m-375m",
+     "low_m": 365.0,
+     "high_m": 375.0,
+     "mid": 0.295,
+     "best_bid": 0.03,
+     "best_ask": 0.56,
+     "last": null,
+     "volume": null,
+     "closed": false,
+     "token_yes": "1188798982240256167316615911513322384572489881331520905506605811080810725888"
+    },
+    {
+     "label": "375m-385m",
+     "low_m": 375.0,
+     "high_m": 385.0,
+     "mid": 0.315,
+     "best_bid": 0.05,
+     "best_ask": 0.58,
+     "last": null,
+     "volume": null,
+     "closed": false,
+     "token_yes": "1188798982240256167316615911513322384572489881331520905506605811080810726144"
+    },
+    {
+     "label": "385m-395m",
+     "low_m": 385.0,
+     "high_m": 395.0,
+     "mid": 0.36,
+     "best_bid": 0.13,
+     "best_ask": 0.59,
+     "last": 0.08,
+     "volume": 62.01,
+     "closed": false,
+     "token_yes": "1188798982240256167316615911513322384572489881331520905506605811080810726400"
+    },
+    {
+     "label": "395m-405m",
+     "low_m": 395.0,
+     "high_m": 405.0,
+     "mid": 0.365,
+     "best_bid": 0.13,
+     "best_ask": 0.6,
+     "last": 0.12,
+     "volume": 80.0,
+     "closed": false,
+     "token_yes": "1188798982240256167316615911513322384572489881331520905506605811080810726656"
+    },
+    {
+     "label": "405m+",
+     "low_m": 405.0,
+     "high_m": null,
+     "mid": 0.3,
+     "best_bid": 0.06,
+     "best_ask": 0.54,
+     "last": null,
+     "volume": null,
+     "closed": false,
+     "token_yes": "1188798982240256167316615911513322384572489881331520905506605811080810726912"
+    }
+   ]
+  }
+ ]
+}
