@@ -507,6 +507,13 @@
       "added": "2026-12-04"
     },
     {
+      "title": "Seekers of Infinite Love",
+      "release_date": "2027-02-26",
+      "distributor": "Quiver Distribution",
+      "source": "wikipedia",
+      "added": "2026-12-17"
+    },
+    {
       "title": "Gatto",
       "release_date": "2027-03-05",
       "distributor": "Walt Disney Studios Motion Pictures",
@@ -610,6 +617,27 @@
       "distributor": "Paramount Primal",
       "source": "wikipedia",
       "added": "2026-12-10"
+    },
+    {
+      "title": "Not Alone",
+      "release_date": "2027-04-16",
+      "distributor": "Universal Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-17"
+    },
+    {
+      "title": "Monitor",
+      "release_date": "2027-04-16",
+      "distributor": "Searchlight Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-17"
+    },
+    {
+      "title": "Chasing Summer",
+      "release_date": "2027-04-16",
+      "distributor": "Magenta Light Studios",
+      "source": "wikipedia",
+      "added": "2026-12-17"
     }
   ]
 }

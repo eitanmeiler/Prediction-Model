@@ -5288,5 +5288,10 @@
   "query": "The Mark",
   "kind": "term",
   "label": "The Mark"
+ },
+ "Red, White & Royal Wedding|2027": {
+  "query": "Red White Royal Wedding",
+  "kind": "term",
+  "label": "Red White Royal Wedding"
  }
 }
