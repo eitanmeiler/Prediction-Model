@@ -5293,5 +5293,25 @@
   "query": "Red White Royal Wedding",
   "kind": "term",
   "label": "Red White Royal Wedding"
+ },
+ "The Revenge of La Llorona|2027": {
+  "query": "/g/11y0tddkrk",
+  "kind": "topic",
+  "label": "The Revenge of La Llorona"
+ },
+ "K-Pop: The Debut|2027": {
+  "query": "/g/11xm607r8k",
+  "kind": "topic",
+  "label": "K-Pop: The Debut"
+ },
+ "Live Like That|2027": {
+  "query": "Live Like That",
+  "kind": "term",
+  "label": "Live Like That"
+ },
+ "Seekers of Infinite Love|2027": {
+  "query": "/g/11m_507sgy",
+  "kind": "topic",
+  "label": "Seekers of Infinite Love"
  }
 }
