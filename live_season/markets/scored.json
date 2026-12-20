@@ -79,5 +79,173 @@
     "pnl": 103.57
    }
   ]
+ },
+ {
+  "title": "Dune: Part Three",
+  "release_date": "2026-12-18",
+  "basis": "locked",
+  "volume": 66198.83568,
+  "forecast_m": 46.8,
+  "actual_m": 78.0,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.0,
+   "mids_ok": true,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<70m",
+    "market": 0.039,
+    "ours": 0.772,
+    "v3": 0.725
+   },
+   {
+    "label": "70m-90m",
+    "market": 0.755,
+    "ours": 0.115,
+    "v3": 0.131
+   },
+   {
+    "label": "90m-110m",
+    "market": 0.185,
+    "ours": 0.056,
+    "v3": 0.068
+   },
+   {
+    "label": "110m-130m",
+    "market": 0.015,
+    "ours": 0.028,
+    "v3": 0.035
+   },
+   {
+    "label": "130m+",
+    "market": 0.006,
+    "ours": 0.029,
+    "v3": 0.041
+   }
+  ],
+  "actual_bracket": "70m-90m",
+  "rps": {
+   "ours": 0.1532,
+   "v3": 0.1385,
+   "market": 0.0111
+  },
+  "log": {
+   "ours": -2.163,
+   "v3": -2.033,
+   "market": -0.281
+  },
+  "positions": [
+   {
+    "bracket": "<70m",
+    "side": "YES",
+    "cost": 0.051,
+    "p_ours": 0.772,
+    "won": false,
+    "pnl": -100.95
+   },
+   {
+    "bracket": "70m-90m",
+    "side": "NO",
+    "cost": 0.26,
+    "p_ours": 0.885,
+    "won": false,
+    "pnl": -100.74
+   },
+   {
+    "bracket": "90m-110m",
+    "side": "NO",
+    "cost": 0.83,
+    "p_ours": 0.944,
+    "won": true,
+    "pnl": 20.31
+   }
+  ]
+ },
+ {
+  "title": "Avengers: Doomsday",
+  "release_date": "2026-12-18",
+  "basis": "locked",
+  "volume": 1081658.783293,
+  "forecast_m": 95.8,
+  "actual_m": 365.0,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.018,
+   "mids_ok": true,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<260m",
+    "market": 0.005,
+    "ours": 0.968,
+    "v3": 0.937
+   },
+   {
+    "label": "260m-300m",
+    "market": 0.006,
+    "ours": 0.015,
+    "v3": 0.026
+   },
+   {
+    "label": "300m-340m",
+    "market": 0.007,
+    "ours": 0.008,
+    "v3": 0.015
+   },
+   {
+    "label": "340m-360m",
+    "market": 0.027,
+    "ours": 0.002,
+    "v3": 0.005
+   },
+   {
+    "label": "360m-400m",
+    "market": 0.416,
+    "ours": 0.003,
+    "v3": 0.006
+   },
+   {
+    "label": "400m+",
+    "market": 0.538,
+    "ours": 0.004,
+    "v3": 0.01
+   }
+  ],
+  "actual_bracket": "360m-400m",
+  "rps": {
+   "ours": 0.7737,
+   "v3": 0.7468,
+   "market": 0.0583
+  },
+  "log": {
+   "ours": -5.298,
+   "v3": -5.042,
+   "market": -0.876
+  },
+  "positions": [
+   {
+    "bracket": "360m-400m",
+    "side": "NO",
+    "cost": 0.594,
+    "p_ours": 0.997,
+    "won": false,
+    "pnl": -100.41
+   },
+   {
+    "bracket": "400m+",
+    "side": "NO",
+    "cost": 0.468,
+    "p_ours": 0.996,
+    "won": true,
+    "pnl": 113.14
+   }
+  ]
  }
 ]
