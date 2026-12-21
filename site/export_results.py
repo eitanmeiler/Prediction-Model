@@ -24,7 +24,6 @@ FINAL = {"sunday_estimate", "bom_actual"}
 V2_FACTOR = 1.37  # must match models/forecast_live.py (Amendment 7)
 V3_B, V3_HINGE_M = 0.126, 25.0  # must match models/forecast_live.py (Amendment 9)
 A9_START = "2026-11-25"  # Amendment 9: v3 is scored from these openings on (earlier films: retro)
-AMENDMENTS_SHOWN_FROM = 10  # site lists only the newest published batch of amendments
 A7_START = "2026-11-11"  # Amendment 7: v2 and Combined are locked and scored from these openings on
 A8_START = "2026-11-18"  # Amendment 8: equal-width range test; clean set starts with these openings
 SIDE_CASES = {"Wild Horse Nine"}  # limited releases, outside the model's population (HYPOTHESES.md): shown, not scored
@@ -271,18 +270,51 @@ def main():
                                       "RPS = ranked probability score (lower is better). Paper ledger: fixed rule, notional $100 "
                                       "positions, never real money; no edge is claimed below 30 positions. Retro = this season's "
                                       "earlier films, illustration only."}
-    # Full history stays in HYPOTHESES.md. The site lists only the newest published batch:
-    # when a new batch goes live, set AMENDMENTS_SHOWN_FROM to its first number.
+    # Amendments for the site. Full text stays in HYPOTHESES.md. The page shows the latest one up front
+    # (summary.amendment_latest) and the rest behind "View all" (summary.amendments_all, newest first).
+    # summary.amendments keeps only the latest, so older page versions also show just one.
     all_amendments = [
-        {"n": 7, "date": "2026-11-08", "title": "Non-English event films (v2) and a Combined forecast with Hollywood", "status": "live"},
-        {"n": 8, "date": "2026-11-17", "title": "A fair scorecard: equal-width ranges", "status": "live"},
-        {"n": 9, "date": "2026-11-23", "title": "Big-film correction (v3)", "status": "live"},
-        {"n": 10, "date": "2026-11-25", "title": "Google Trends test for big films", "status": "failed its pre-registered test (2026-11-30); not used",
+        {"n": 1, "date": "2026-10-18", "title": "Free data instead of licensed data", "status": "superseded by 2",
+         "changed": "Switched to free public sources and defined which films count."},
+        {"n": 2, "date": "2026-10-19", "title": "Official openings from Box Office Mojo", "status": "in effect",
+         "changed": "Used Box Office Mojo's official opening numbers; the study covers films opening in 800+ theaters."},
+        {"n": 3, "date": "2026-10-19", "title": "No budget data (it leaks the answer)", "status": "in effect",
+         "changed": "Removed budget, which is entered after release, and fixed how the market level is measured."},
+        {"n": 4, "date": "2026-10-19", "title": "Faith and Spanish-language audiences", "status": "tested",
+         "changed": "Added a test of whether community audiences are systematically under-forecast."},
+        {"n": 5, "date": "2026-10-20", "title": "Breakout films from online creators", "status": "tested",
+         "changed": "Defined rules for creator-native and community films before analysing breakouts."},
+        {"n": 6, "date": "2026-10-20", "title": "Word of mouth after release", "status": "tested",
+         "changed": "Added a test of whether early post-release attention predicts a film's legs."},
+        {"n": 7, "date": "2026-11-08", "title": "Non-English event films (v2) and a Combined forecast with Hollywood",
+         "status": "in effect", "changed": "Added v2 for big non-English releases and a Combined forecast that averages ours with Hollywood's."},
+        {"n": 8, "date": "2026-11-17", "title": "A fair scorecard: equal-width ranges", "status": "in effect",
+         "changed": "Compared ranges of equal width, so a wider range can't win by default."},
+        {"n": 9, "date": "2026-11-23", "title": "Big-film correction (v3)", "status": "in effect",
+         "changed": "Added v3, which raises large forecasts, after the model under-forecast 40 of 42 openings above $100M."},
+        {"n": 10, "date": "2026-11-25", "title": "Google Trends test for big films", "status": "failed its test; not used",
+         "changed": "Tested Google search interest as a big-film fix.",
          "note": "Google search interest did not close the big-film gap (×1.76 → ×1.73) and raised the typical miss from 33.4% to 34.6%."},
-        {"n": 11, "date": "2026-11-30", "title": "Prediction markets as a third benchmark, probability scoring, paper ledger", "status": "live from Dec 4"},
-        {"n": 12, "date": "2026-11-30", "title": "Evaluation and reporting standards from the 2025-26 literature", "status": "adopted; measurements pending"},
+        {"n": 11, "date": "2026-11-30", "title": "Prediction markets as a third benchmark", "status": "in effect from Dec 4",
+         "changed": "Added Polymarket as a benchmark, probability scoring and a paper-only ledger."},
+        {"n": 12, "date": "2026-11-30", "title": "Reporting standards from recent research", "status": "in effect",
+         "changed": "Adopted stricter reporting: no claims without numbers, and time-ordered tests only."},
+        {"n": 13, "date": "2026-12-21", "title": "A franchise anchor for sequels", "status": "proposed; test not yet run",
+         "changed": "Proposes forecasting sequels from the previous film's opening, blended with the model.",
+         "explanation": "The model still misses the biggest openings by multiples: Avengers: Doomsday was forecast at $95.8M "
+                        "and opened at about $365M. Amendment 9 found that franchise history used as an input barely moves the "
+                        "model. This amendment tests a separate, simple forecaster for sequels: start from the previous "
+                        "installment's opening, apply the typical sequel ratio, and blend that with the model. It is tested on "
+                        "2017-2025 films first; it is used only if it closes at least part of the big-film gap without making "
+                        "other forecasts worse.",
+         "builds_on": ["Amendment 9 added v3, a correction for big films, which helps only a little.",
+                       "Amendment 10 tested Google search interest; it failed.",
+                       "Amendments 7 and 11 compare every forecast with Hollywood and Polymarket, which see presales."]},
     ]
-    summary["amendments"] = [a for a in all_amendments if a["n"] >= AMENDMENTS_SHOWN_FROM]
+    latest = max(all_amendments, key=lambda a: a["n"])
+    summary["amendment_latest"] = latest
+    summary["amendments_all"] = sorted(all_amendments, key=lambda a: -a["n"])
+    summary["amendments"] = [latest]
     out = {
         "project": "Opening Night: what predicts a box office opening now?",
         "author": "Eitan Meiler",
