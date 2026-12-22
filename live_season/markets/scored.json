@@ -86,7 +86,7 @@
   "basis": "locked",
   "volume": 66198.83568,
   "forecast_m": 46.8,
-  "actual_m": 78.0,
+  "actual_m": 78.001,
   "checks": {
    "market_found": true,
    "mids_sum": 1.0,
@@ -171,7 +171,7 @@
   "basis": "locked",
   "volume": 1081658.783293,
   "forecast_m": 95.8,
-  "actual_m": 365.0,
+  "actual_m": 365.317,
   "checks": {
    "market_found": true,
    "mids_sum": 1.018,
@@ -247,5 +247,66 @@
     "pnl": 113.14
    }
   ]
+ },
+ {
+  "title": "Mr. Irrelevant",
+  "release_date": "2026-12-25",
+  "basis": "locked",
+  "volume": 9525.765716,
+  "forecast_m": 3.9,
+  "actual_m": null,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 0.875,
+   "mids_ok": false,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": null
+  },
+  "brackets": [
+   {
+    "label": "<4m",
+    "market": 0.053,
+    "ours": 0.519,
+    "v3": 0.519
+   },
+   {
+    "label": "4m-6m",
+    "market": 0.2,
+    "ours": 0.267,
+    "v3": 0.267
+   },
+   {
+    "label": "6m-8m",
+    "market": 0.28,
+    "ours": 0.121,
+    "v3": 0.121
+   },
+   {
+    "label": "8m-10m",
+    "market": 0.27,
+    "ours": 0.052,
+    "v3": 0.052
+   },
+   {
+    "label": "10m-12m",
+    "market": 0.069,
+    "ours": 0.022,
+    "v3": 0.022
+   },
+   {
+    "label": "12m-14m",
+    "market": 0.051,
+    "ours": 0.01,
+    "v3": 0.01
+   },
+   {
+    "label": "14m+",
+    "market": 0.078,
+    "ours": 0.01,
+    "v3": 0.01
+   }
+  ],
+  "positions": []
  }
 ]

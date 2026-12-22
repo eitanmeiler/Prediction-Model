@@ -1,12 +1,13 @@
 # Amendment 11 results (pre-registered, from Dec 4 openings)
 
-Generated 2026-12-20 12:11. Rules: HYPOTHESES.md Amendment 11. Notional money only.
+Generated 2026-12-22 12:25. Rules: HYPOTHESES.md Amendment 11. Notional money only.
 
 | Film | Volume | Actual | Bracket | RPS ours | RPS v3 | RPS market | Log ours | Log market | Checks |
 |---|---|---|---|---|---|---|---|---|---|
 | Violent Night 2 | $22,379 | 7.558 | 6m-8m | 0.1811 | 0.1811 | 0.1161 | -1.848 | -1.605 | pass (mids 1.071) |
-| Dune: Part Three | $66,199 | 78.0 | 70m-90m | 0.1532 | 0.1385 | 0.0111 | -2.163 | -0.281 | pass (mids 1.0) |
-| Avengers: Doomsday | $1,081,659 | 365.0 | 360m-400m | 0.7737 | 0.7468 | 0.0583 | -5.298 | -0.876 | pass (mids 1.018) |
+| Dune: Part Three | $66,199 | 78.001 | 70m-90m | 0.1532 | 0.1385 | 0.0111 | -2.163 | -0.281 | pass (mids 1.0) |
+| Avengers: Doomsday | $1,081,659 | 365.317 | 360m-400m | 0.7737 | 0.7468 | 0.0583 | -5.298 | -0.876 | pass (mids 1.018) |
+| Mr. Irrelevant | $9,526 | - | - | - | - | - | - | - | FAIL (mids 0.875) |
 
 Mean RPS (lower is better): ours 0.3693, v3 0.3555, market 0.0618 over 3 films.
 
