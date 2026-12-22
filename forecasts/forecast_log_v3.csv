@@ -6,3 +6,4 @@ frozen_at_utc,git_commit,film_id,title,release_date,checkpoint,v3_forecast_m,v3_
 2026-12-16T16:53:41Z,870b39b,20261218_dune_part_three,Dune: Part Three,2026-12-18,T-7,50.6,28.8,115.0
 2026-12-16T16:53:41Z,870b39b,20261218_avengers_doomsday,Avengers: Doomsday,2026-12-18,T-7,113.5,64.4,257.5
 2026-12-20T17:10:38Z,8d320b5,20261223_the_angry_birds_movie_3,The Angry Birds Movie 3,2026-12-23,T-7,7.1,4.0,16.2
+2026-12-22T17:24:21Z,5c22fa0,20261225_mr_irrelevant,Mr. Irrelevant,2026-12-25,T-7,3.9,2.2,8.9

@@ -1,0 +1,107 @@
+{
+ "film_id": "20261225_mr_irrelevant",
+ "title": "Mr. Irrelevant",
+ "release_date": "2026-12-25",
+ "snapshot_utc": "20261222T171948Z",
+ "source": "Polymarket (gamma API, public)",
+ "market": {
+  "title": "\"Mr. Irrelevant\" Opening Weekend Box Office",
+  "slug": "mr-irrelevant-opening-weekend-box-office",
+  "volume": 9525.765716,
+  "taker_base_fee": 1000,
+  "fee_schedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "description": "This market will resolve according to how much \"Mr. Irrelevant\" will gross domestically on its 3-day wide opening weekend (December 25 - 27).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) figure for that weekend is available, and no later than January 27, 2027, 11:59 PM ET. The primary resolution source is the figure for the weekend of December 25 - 27 in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 27, 2027, 11:59 PM ET, this",
+  "brackets": [
+   {
+    "label": "<4m",
+    "low_m": 0.0,
+    "high_m": 4.0,
+    "mid": 0.046,
+    "best_bid": 0.017,
+    "best_ask": 0.075,
+    "last": 0.037,
+    "volume": 403.117752,
+    "closed": false,
+    "token_yes": "932925628581928786620415377314369496737234240717209436175240663077302042624"
+   },
+   {
+    "label": "4m-6m",
+    "low_m": 4.0,
+    "high_m": 6.0,
+    "mid": 0.175,
+    "best_bid": 0.13,
+    "best_ask": 0.22,
+    "last": 0.21,
+    "volume": 370.025033,
+    "closed": false,
+    "token_yes": "932925628581928786620415377314369496737234240717209436175240663077302042880"
+   },
+   {
+    "label": "6m-8m",
+    "low_m": 6.0,
+    "high_m": 8.0,
+    "mid": 0.245,
+    "best_bid": 0.23,
+    "best_ask": 0.26,
+    "last": 0.25,
+    "volume": 6065.889199,
+    "closed": false,
+    "token_yes": "932925628581928786620415377314369496737234240717209436175240663077302043136"
+   },
+   {
+    "label": "8m-10m",
+    "low_m": 8.0,
+    "high_m": 10.0,
+    "mid": 0.236,
+    "best_bid": 0.194,
+    "best_ask": 0.278,
+    "last": 0.28,
+    "volume": 954.842344,
+    "closed": false,
+    "token_yes": "932925628581928786620415377314369496737234240717209436175240663077302043392"
+   },
+   {
+    "label": "10m-12m",
+    "low_m": 10.0,
+    "high_m": 12.0,
+    "mid": 0.06,
+    "best_bid": 0.051,
+    "best_ask": 0.069,
+    "last": 0.068,
+    "volume": 897.085419,
+    "closed": false,
+    "token_yes": "932925628581928786620415377314369496737234240717209436175240663077302043648"
+   },
+   {
+    "label": "12m-14m",
+    "low_m": 12.0,
+    "high_m": 14.0,
+    "mid": 0.045,
+    "best_bid": 0.03,
+    "best_ask": 0.06,
+    "last": 0.06,
+    "volume": 599.695969,
+    "closed": false,
+    "token_yes": "932925628581928786620415377314369496737234240717209436175240663077302043904"
+   },
+   {
+    "label": "14m+",
+    "low_m": 14.0,
+    "high_m": null,
+    "mid": 0.068,
+    "best_bid": 0.051,
+    "best_ask": 0.085,
+    "last": 0.049,
+    "volume": 235.11,
+    "closed": false,
+    "token_yes": "932925628581928786620415377314369496737234240717209436175240663077302044160"
+   }
+  ]
+ },
+ "companions": []
+}
