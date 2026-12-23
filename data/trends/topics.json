@@ -5318,5 +5318,10 @@
   "query": "Run Amok",
   "kind": "term",
   "label": "Run Amok"
+ },
+ "Lucy Schulman|2027": {
+  "query": "/g/11z66x_wl3",
+  "kind": "topic",
+  "label": "Lucy Schulman"
  }
 }
