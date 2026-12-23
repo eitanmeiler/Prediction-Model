@@ -234,12 +234,14 @@
     {
       "title": "Jumanji: Open World",
       "release_date": "2026-12-25",
-      "distributor": "Sony Pictures Releasing"
+      "distributor": "Sony Pictures Releasing",
+      "open_theaters": 3292
     },
     {
       "title": "Werwulf",
       "release_date": "2026-12-25",
-      "distributor": "Focus Features"
+      "distributor": "Focus Features",
+      "open_theaters": 2636
     },
     {
       "title": "Mr. Irrelevant",
@@ -413,6 +415,13 @@
       "added": "2026-12-08"
     },
     {
+      "title": "Kristallnacht",
+      "release_date": "2027-01-29",
+      "distributor": "Quiver Distribution",
+      "source": "wikipedia",
+      "added": "2026-12-23"
+    },
+    {
       "title": "Ice Age: Boiling Point",
       "release_date": "2027-02-05",
       "distributor": "20th Century Studios",
@@ -574,6 +583,13 @@
       "added": "2026-12-12"
     },
     {
+      "title": "Judgment Day",
+      "release_date": "2027-03-12",
+      "distributor": "Amazon MGM Studios",
+      "source": "wikipedia",
+      "added": "2026-12-23"
+    },
+    {
       "title": "Sonic the Hedgehog 4",
       "release_date": "2027-03-19",
       "distributor": "Paramount Pictures",
@@ -656,6 +672,20 @@
       "distributor": "Magenta Light Studios",
       "source": "wikipedia",
       "added": "2026-12-17"
+    },
+    {
+      "title": "They Know",
+      "release_date": "2027-04-16",
+      "distributor": "Black Bear Pictures",
+      "source": "wikipedia",
+      "added": "2026-12-23"
+    },
+    {
+      "title": "Cliffhanger",
+      "release_date": "2027-04-16",
+      "distributor": "Vertical",
+      "source": "wikipedia",
+      "added": "2026-12-23"
     }
   ]
 }

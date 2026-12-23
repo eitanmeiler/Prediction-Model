@@ -1,0 +1,119 @@
+{
+ "film_id": "20261225_jumanji_open_world",
+ "title": "Jumanji: Open World",
+ "release_date": "2026-12-25",
+ "snapshot_utc": "20261223T182608Z",
+ "source": "Polymarket (gamma API, public)",
+ "market": {
+  "title": "\"Jumanji: Open World\" Opening Weekend Box Office?",
+  "slug": "jumanji-open-world-opening-weekend-box-office",
+  "volume": 22157.144641,
+  "taker_base_fee": 1000,
+  "fee_schedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "description": "This market will resolve according to how much \"Jumanji: Open World\" will gross domestically on its 3-day wide opening weekend (December 25 - 27).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) figure for that weekend is available, and no later than January 27, 2027, 11:59 PM ET. The primary resolution source is the figure for the weekend of December 25 - 27 in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 27, 2027, 11:59 PM ET,",
+  "brackets": [
+   {
+    "label": "<35m",
+    "low_m": 0.0,
+    "high_m": 35.0,
+    "mid": 0.0055,
+    "best_bid": 0.005,
+    "best_ask": 0.006,
+    "last": 0.01,
+    "volume": 951.071295,
+    "closed": false,
+    "token_yes": "1035000128076140573463199953896051627427798250339495139050052406269249060864"
+   },
+   {
+    "label": "35m-40m",
+    "low_m": 35.0,
+    "high_m": 40.0,
+    "mid": 0.0455,
+    "best_bid": 0.039,
+    "best_ask": 0.052,
+    "last": 0.102,
+    "volume": 1510.13995,
+    "closed": false,
+    "token_yes": "1035000128076140573463199953896051627427798250339495139050052406269249061120"
+   },
+   {
+    "label": "40m-45m",
+    "low_m": 40.0,
+    "high_m": 45.0,
+    "mid": 0.089,
+    "best_bid": 0.068,
+    "best_ask": 0.11,
+    "last": 0.101,
+    "volume": 1711.774918,
+    "closed": false,
+    "token_yes": "1035000128076140573463199953896051627427798250339495139050052406269249061376"
+   },
+   {
+    "label": "45m-50m",
+    "low_m": 45.0,
+    "high_m": 50.0,
+    "mid": 0.167,
+    "best_bid": 0.111,
+    "best_ask": 0.223,
+    "last": 0.208,
+    "volume": 2119.10814,
+    "closed": false,
+    "token_yes": "1035000128076140573463199953896051627427798250339495139050052406269249061632"
+   },
+   {
+    "label": "50m-55m",
+    "low_m": 50.0,
+    "high_m": 55.0,
+    "mid": 0.16,
+    "best_bid": 0.1,
+    "best_ask": 0.22,
+    "last": 0.14,
+    "volume": 1577.264853,
+    "closed": false,
+    "token_yes": "1035000128076140573463199953896051627427798250339495139050052406269249061888"
+   },
+   {
+    "label": "55m-60m",
+    "low_m": 55.0,
+    "high_m": 60.0,
+    "mid": 0.112,
+    "best_bid": 0.072,
+    "best_ask": 0.152,
+    "last": 0.122,
+    "volume": 2132.223867,
+    "closed": false,
+    "token_yes": "1035000128076140573463199953896051627427798250339495139050052406269249062144"
+   },
+   {
+    "label": "60m-65m",
+    "low_m": 60.0,
+    "high_m": 65.0,
+    "mid": 0.2095,
+    "best_bid": 0.182,
+    "best_ask": 0.237,
+    "last": 0.16,
+    "volume": 2336.466509,
+    "closed": false,
+    "token_yes": "1035000128076140573463199953896051627427798250339495139050052406269249062400"
+   },
+   {
+    "label": "65m+",
+    "low_m": 65.0,
+    "high_m": null,
+    "mid": 0.335,
+    "best_bid": 0.32,
+    "best_ask": 0.35,
+    "last": 0.34,
+    "volume": 9819.095109,
+    "closed": false,
+    "token_yes": "1035000128076140573463199953896051627427798250339495139050052406269249062656"
+   }
+  ]
+ },
+ "companions": []
+}

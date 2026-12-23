@@ -1,0 +1,107 @@
+{
+ "film_id": "20261225_werwulf",
+ "title": "Werwulf",
+ "release_date": "2026-12-25",
+ "snapshot_utc": "20261223T182608Z",
+ "source": "Polymarket (gamma API, public)",
+ "market": {
+  "title": "\"Werwulf\" Opening Weekend Box Office?",
+  "slug": "werwulf-opening-weekend-box-office",
+  "volume": 18149.671685,
+  "taker_base_fee": 1000,
+  "fee_schedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "description": "This market will resolve according to how much \"Werwulf\" will gross domestically on its 3-day wide opening weekend (December 25 - 27).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) figure for that weekend is available, and no later than January 27, 2027, 11:59 PM ET. The primary resolution source is the figure for the weekend of December 25 - 27 in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 27, 2027, 11:59 PM ET, this market",
+  "brackets": [
+   {
+    "label": "<12m",
+    "low_m": 0.0,
+    "high_m": 12.0,
+    "mid": 0.0175,
+    "best_bid": 0.006,
+    "best_ask": 0.029,
+    "last": 0.066,
+    "volume": 1514.154203,
+    "closed": false,
+    "token_yes": "1286474509310594914551934069588122668181796270146336335507374736850219433984"
+   },
+   {
+    "label": "12m-16m",
+    "low_m": 12.0,
+    "high_m": 16.0,
+    "mid": 0.044,
+    "best_bid": 0.014,
+    "best_ask": 0.074,
+    "last": 0.107,
+    "volume": 7285.827895,
+    "closed": false,
+    "token_yes": "1286474509310594914551934069588122668181796270146336335507374736850219434240"
+   },
+   {
+    "label": "16m-20m",
+    "low_m": 16.0,
+    "high_m": 20.0,
+    "mid": 0.37,
+    "best_bid": 0.29,
+    "best_ask": 0.45,
+    "last": 0.42,
+    "volume": 1243.875864,
+    "closed": false,
+    "token_yes": "1286474509310594914551934069588122668181796270146336335507374736850219434496"
+   },
+   {
+    "label": "20m-24m",
+    "low_m": 20.0,
+    "high_m": 24.0,
+    "mid": 0.23,
+    "best_bid": 0.21,
+    "best_ask": 0.25,
+    "last": 0.26,
+    "volume": 2215.917975,
+    "closed": false,
+    "token_yes": "1286474509310594914551934069588122668181796270146336335507374736850219434752"
+   },
+   {
+    "label": "24m-28m",
+    "low_m": 24.0,
+    "high_m": 28.0,
+    "mid": 0.14,
+    "best_bid": 0.13,
+    "best_ask": 0.15,
+    "last": 0.13,
+    "volume": 702.890088,
+    "closed": false,
+    "token_yes": "1286474509310594914551934069588122668181796270146336335507374736850219435008"
+   },
+   {
+    "label": "28m-32m",
+    "low_m": 28.0,
+    "high_m": 32.0,
+    "mid": 0.1385,
+    "best_bid": 0.1,
+    "best_ask": 0.177,
+    "last": 0.136,
+    "volume": 1681.525479,
+    "closed": false,
+    "token_yes": "1286474509310594914551934069588122668181796270146336335507374736850219435264"
+   },
+   {
+    "label": "32m+",
+    "low_m": 32.0,
+    "high_m": null,
+    "mid": 0.0395,
+    "best_bid": 0.027,
+    "best_ask": 0.052,
+    "last": 0.025,
+    "volume": 3505.480181,
+    "closed": false,
+    "token_yes": "1286474509310594914551934069588122668181796270146336335507374736850219435520"
+   }
+  ]
+ },
+ "companions": []
+}

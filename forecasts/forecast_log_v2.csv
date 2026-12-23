@@ -11,3 +11,5 @@ frozen_at_utc,git_commit,film_id,title,release_date,checkpoint,v2_adjusted,v2_fo
 2026-12-16T16:53:41Z,870b39b,20261218_avengers_doomsday,Avengers: Doomsday,2026-12-18,T-7,False,95.8,54.4,217.4
 2026-12-20T17:10:38Z,8d320b5,20261223_the_angry_birds_movie_3,The Angry Birds Movie 3,2026-12-23,T-7,False,7.1,4.0,16.2
 2026-12-22T17:24:21Z,5c22fa0,20261225_mr_irrelevant,Mr. Irrelevant,2026-12-25,T-7,False,3.9,2.2,8.9
+2026-12-23T18:28:19Z,c354507,20261225_werwulf,Werwulf,2026-12-25,T-7,False,7.0,4.0,15.8
+2026-12-23T18:28:19Z,c354507,20261225_jumanji_open_world,Jumanji: Open World,2026-12-25,T-7,False,14.7,8.4,33.4
