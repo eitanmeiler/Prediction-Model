@@ -5323,5 +5323,10 @@
   "query": "/g/11z66x_wl3",
   "kind": "topic",
   "label": "Lucy Schulman"
+ },
+ "Kristallnacht|2027": {
+  "query": "Kristallnacht",
+  "kind": "term",
+  "label": "Kristallnacht"
  }
 }
