@@ -686,6 +686,27 @@
       "distributor": "Vertical",
       "source": "wikipedia",
       "added": "2026-12-23"
+    },
+    {
+      "title": "Spaceballs: The New One",
+      "release_date": "2027-04-23",
+      "distributor": "Amazon MGM Studios",
+      "source": "wikipedia",
+      "added": "2026-12-24"
+    },
+    {
+      "title": "A Place in Hell",
+      "release_date": "2027-04-23",
+      "distributor": "Neon",
+      "source": "wikipedia",
+      "added": "2026-12-24"
+    },
+    {
+      "title": "Family Movie",
+      "release_date": "2027-04-23",
+      "distributor": "Variance Films",
+      "source": "wikipedia",
+      "added": "2026-12-24"
     }
   ]
 }
