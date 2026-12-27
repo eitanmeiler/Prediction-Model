@@ -254,14 +254,14 @@
   "basis": "locked",
   "volume": 9525.765716,
   "forecast_m": 3.9,
-  "actual_m": null,
+  "actual_m": 9.5,
   "checks": {
    "market_found": true,
    "mids_sum": 0.875,
    "mids_ok": false,
    "ours_sum": 1.0,
    "ours_ok": true,
-   "settles_once": null
+   "settles_once": true
   },
   "brackets": [
    {
@@ -307,6 +307,217 @@
     "v3": 0.01
    }
   ],
+  "actual_bracket": "8m-10m",
+  "rps": {
+   "ours": 0.2848,
+   "v3": 0.2848,
+   "market": 0.0687
+  },
+  "log": {
+   "ours": -2.962,
+   "v3": -2.962,
+   "market": -1.31
+  },
   "positions": []
+ },
+ {
+  "title": "Werwulf",
+  "release_date": "2026-12-25",
+  "basis": "locked",
+  "volume": 18149.671685,
+  "forecast_m": 7.0,
+  "actual_m": 20.0,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 0.98,
+   "mids_ok": true,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<12m",
+    "market": 0.018,
+    "ours": 0.843,
+    "v3": 0.843
+   },
+   {
+    "label": "12m-16m",
+    "market": 0.045,
+    "ours": 0.096,
+    "v3": 0.096
+   },
+   {
+    "label": "16m-20m",
+    "market": 0.378,
+    "ours": 0.036,
+    "v3": 0.036
+   },
+   {
+    "label": "20m-24m",
+    "market": 0.235,
+    "ours": 0.014,
+    "v3": 0.014
+   },
+   {
+    "label": "24m-28m",
+    "market": 0.143,
+    "ours": 0.006,
+    "v3": 0.006
+   },
+   {
+    "label": "28m-32m",
+    "market": 0.141,
+    "ours": 0.003,
+    "v3": 0.003
+   },
+   {
+    "label": "32m+",
+    "market": 0.04,
+    "ours": 0.002,
+    "v3": 0.002
+   }
+  ],
+  "actual_bracket": "20m-24m",
+  "rps": {
+   "ours": 0.4236,
+   "v3": 0.4236,
+   "market": 0.0564
+  },
+  "log": {
+   "ours": -4.247,
+   "v3": -4.247,
+   "market": -1.449
+  },
+  "positions": [
+   {
+    "bracket": "16m-20m",
+    "side": "NO",
+    "cost": 0.71,
+    "p_ours": 0.964,
+    "won": true,
+    "pnl": 40.56
+   },
+   {
+    "bracket": "20m-24m",
+    "side": "NO",
+    "cost": 0.79,
+    "p_ours": 0.986,
+    "won": false,
+    "pnl": -100.21
+   },
+   {
+    "bracket": "24m-28m",
+    "side": "NO",
+    "cost": 0.87,
+    "p_ours": 0.994,
+    "won": true,
+    "pnl": 14.81
+   }
+  ]
+ },
+ {
+  "title": "Jumanji: Open World",
+  "release_date": "2026-12-25",
+  "basis": "locked",
+  "volume": 22157.144641,
+  "forecast_m": 14.7,
+  "actual_m": 56.0,
+  "checks": {
+   "market_found": true,
+   "mids_sum": 1.123,
+   "mids_ok": false,
+   "ours_sum": 1.0,
+   "ours_ok": true,
+   "settles_once": true
+  },
+  "brackets": [
+   {
+    "label": "<35m",
+    "market": 0.005,
+    "ours": 0.946,
+    "v3": 0.946
+   },
+   {
+    "label": "35m-40m",
+    "market": 0.04,
+    "ours": 0.022,
+    "v3": 0.022
+   },
+   {
+    "label": "40m-45m",
+    "market": 0.079,
+    "ours": 0.013,
+    "v3": 0.013
+   },
+   {
+    "label": "45m-50m",
+    "market": 0.149,
+    "ours": 0.007,
+    "v3": 0.007
+   },
+   {
+    "label": "50m-55m",
+    "market": 0.142,
+    "ours": 0.004,
+    "v3": 0.004
+   },
+   {
+    "label": "55m-60m",
+    "market": 0.1,
+    "ours": 0.003,
+    "v3": 0.003
+   },
+   {
+    "label": "60m-65m",
+    "market": 0.186,
+    "ours": 0.002,
+    "v3": 0.002
+   },
+   {
+    "label": "65m+",
+    "market": 0.298,
+    "ours": 0.003,
+    "v3": 0.003
+   }
+  ],
+  "actual_bracket": "55m-60m",
+  "rps": {
+   "ours": 0.6799,
+   "v3": 0.6799,
+   "market": 0.0841
+  },
+  "log": {
+   "ours": -5.298,
+   "v3": -5.298,
+   "market": -2.306
+  },
+  "positions": [
+   {
+    "bracket": "45m-50m",
+    "side": "NO",
+    "cost": 0.889,
+    "p_ours": 0.993,
+    "won": true,
+    "pnl": 12.37
+   },
+   {
+    "bracket": "60m-65m",
+    "side": "NO",
+    "cost": 0.818,
+    "p_ours": 0.998,
+    "won": true,
+    "pnl": 22.07
+   },
+   {
+    "bracket": "65m+",
+    "side": "NO",
+    "cost": 0.68,
+    "p_ours": 0.997,
+    "won": true,
+    "pnl": 46.74
+   }
+  ]
  }
 ]
