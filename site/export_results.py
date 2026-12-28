@@ -299,14 +299,14 @@ def main():
          "changed": "Added Polymarket as a benchmark, probability scoring and a paper-only ledger."},
         {"n": 12, "date": "2026-11-30", "title": "Reporting standards from recent research", "status": "in effect",
          "changed": "Adopted stricter reporting: no claims without numbers, and time-ordered tests only."},
-        {"n": 13, "date": "2026-12-21", "title": "A franchise anchor for sequels", "status": "proposed; test not yet run",
-         "changed": "Proposes forecasting sequels from the previous film's opening, blended with the model.",
+        {"n": 13, "date": "2026-12-27", "title": "A franchise anchor for sequels", "status": "failed its test; not used",
+         "changed": "Tested forecasting sequels from the previous film's opening, blended with the model.",
+         "note": "The sequel anchor barely moved the big-film gap (×1.76 → ×1.72; it needed ×1.47 or lower) and raised the typical miss on sequels from 29.1% to 32.9%.",
          "explanation": "The model still misses the biggest openings by multiples: Avengers: Doomsday was forecast at $95.8M "
                         "and opened at about $365M. Amendment 9 found that franchise history used as an input barely moves the "
-                        "model. This amendment tests a separate, simple forecaster for sequels: start from the previous "
-                        "installment's opening, apply the typical sequel ratio, and blend that with the model. It is tested on "
-                        "2017-2025 films first; it is used only if it closes at least part of the big-film gap without making "
-                        "other forecasts worse.",
+                        "model. This amendment tested a separate, simple forecaster for sequels: start from the previous "
+                        "installment's opening, apply the typical sequel ratio, and blend that with the model. It was tested on "
+                        "2017-2025 films under rules fixed in advance, and it failed all three pass conditions, so it is not used.",
          "builds_on": ["Amendment 9 added v3, a correction for big films, which helps only a little.",
                        "Amendment 10 tested Google search interest; it failed.",
                        "Amendments 7 and 11 compare every forecast with Hollywood and Polymarket, which see presales."]},
