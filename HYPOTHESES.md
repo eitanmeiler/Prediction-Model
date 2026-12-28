@@ -461,3 +461,82 @@ caveat applies: thin markets, and open-ended top brackets, measure timing better
 - `analysis/amendment12_eval.py` (written after this amendment is committed);
 - `docs/amendment12_results.md`;
 - for C and D, a live table updated after each weekend.
+
+## Amendment 13 (drafted 2026-12-21, adopted 2026-12-27): a franchise anchor for sequels. Written before any anchor result was computed
+
+**Status: adopted.** Approved by the student 2026-12-27. The text below is the 2026-12-21 draft (commit 97c056c), unchanged.
+The adoption note at the end was added on 2026-12-27, before the script was written or any anchor result computed.
+
+**Why.** The model still misses the biggest openings by multiples. *Avengers: Doomsday* (Dec 18) was locked in at
+$95.8M (v3 $113.5M) and opened at about $365M; *Dune: Part Three* was locked in at $46.8M (v3 $50.6M) and opened at
+about $78M. Amendment 9 showed why franchise *inputs* do not help: the model shrinks toward typical films and made
+little use of a franchise's prior openings (variant A, rejected). This amendment tests a different route: a separate,
+very simple forecaster for sequels, built directly from the previous installment's opening, then blended with the
+model.
+
+**Disclosure.** The idea came from seeing the Dec 18 results (Doomsday ≈ *Endgame*'s $357M opening; Dune 3 ≈ *Part
+Two*'s $82.5M). The 2026 films are therefore not evidence for or against it. They are reported as illustration only.
+The confirmatory test is the 2017-2025 backtest below, whose results nobody has seen.
+
+**Which films (fixed now).** A film is *anchored* if it has at least one earlier film in its franchise family that
+opened in 800+ theaters with an opening of $1M or more. Franchise family = TMDB collections linked by a shared title
+prefix, exactly as `franchise_family()` in `analysis/amendment9_backtest.py` (frozen; no new links are added by hand).
+Re-releases and event screenings are excluded, as in the model. All other films keep their v1 forecast unchanged.
+
+**The anchor (fixed now).**
+- `prev` = the opening of the most recent earlier film in the family (by release date).
+- `anchor` = log(prev) + d, where d = the median of log(opening ÷ prev) over all anchored films released **before the
+  quarter being forecast** (2010 onward; at least 50 such films, else no anchor that quarter).
+- No other inputs, no inflation adjustment, no tuning.
+
+**The blend (fixed now).** On the log scale, v5 = w · anchor + (1 − w) · v1. The weight w is fitted each quarter by
+least squares on anchored films from earlier quarters only (their v1 backtest forecasts and anchors), clipped to
+[0, 1]; w = 0 when fewer than 50 such films exist. Non-anchored films: v5 = v1.
+
+**Test.** Same frozen procedure as Amendments 9 and 10: CatBoost + attention at T-7, rolling quarterly 2017-2025
+(2020-21 excluded), trained on 2016+ films released before each quarter. Nothing about v1 changes.
+- **Primary comparison:** v5 vs v3 (the current big-film remedy), and v5 vs v1.
+- **Secondary (reported, never used for the decision):** anchor alone (w = 1) on anchored films; anchor from the
+  family's *best* prior opening instead of the most recent; v5 with the Amendment 9 stretch on top; ridge in place of
+  CatBoost.
+
+**Outcomes and decision rule (fixed now).**
+- (a) Big films: median actual ÷ forecast for openings above $100M. Baselines: v1 ×1.76, v3 ×1.62.
+- (b) Overall typical miss (median |actual ÷ forecast − 1|), 2017-2025 and 2022-2025. Baseline v1 33.4%.
+- (c) Anchored films only: typical miss, v5 vs v1.
+- (d) Selection check: median actual ÷ forecast for the 10% of films with the highest *forecasts*.
+- **Pass:** (a) ×1.47 or lower (at least 0.15 better than v3) **and** (b) overall no more than 0.3 points worse
+  than v1 **and** (c) anchored films improve.
+- **Strong pass:** pass, and (b) overall improves on v1, with a 95% confidence interval that excludes zero (block
+  bootstrap by quarter on the per-film change in absolute log error, 2,000 draws, seed 0).
+- **Fail:** anything else. Reported as a fail, with the numbers; v5 is not used.
+
+**What happens with the result.**
+- v1 stays the official record whatever happens. Nothing already logged changes.
+- If it **passes**, a **v5** forecast is locked alongside v1, v2, v3 and Combined from the first opening at least 3
+  days after the result is committed. d and w are frozen at their values from the last backtest quarter (2025Q4) and
+  not refit during the season. The site shows v5 under this amendment.
+- The 2026 sequels already graded (*Sunrise on the Reaping*, *Violent Night 2*, *Focker-in-Law*, *Avengers:
+  Doomsday*, *Dune: Part Three*, and any other anchored 2026 film) are reported as illustration only, labelled as seen
+  before the rule was written.
+- If it **fails**, the paper says so, and the big-film gap stays the study's main stated limitation.
+
+**Script.** `analysis/amendment13_anchor_backtest.py`, written only after this amendment is committed. The commit order
+(amendment, then script, then results) is the proof that the rules came first.
+
+**Adoption note (2026-12-27).**
+- *More results seen since the draft.* The Dec 23-25 openings are now known: *Jumanji: Open World* (locked $14.7M, opened
+  about $56M; previous film $59.3M) and *The Angry Birds Movie 3* (locked $7.1M, opened about $9.7M; previous film
+  $10.4M), as Sunday estimates. The decision to adopt was made after seeing them. They are illustration only, like the
+  other 2026 films. The 2017-2025 test is still uncomputed.
+- *Details the draft left open, fixed now.* Only counts of qualifying films were looked at to settle them.
+  1. A film counts as a previous film if its opening theater count is 800+, its opening is $1M+, it is not a re-release
+     or event, and it opened at least 7 days before the film being forecast (the lag used by `franchise_family()`).
+     Films from 2020-21 can be previous films.
+  2. Collections are linked with `prefix()` and the linking step of `franchise_family()`, on the full film table.
+  3. d uses every anchored film in the model table from 2010 on that was released before the quarter, 2020-21 included,
+     because the draft names no exclusion.
+  4. w is a no-intercept least-squares fit of (actual - v1) on (anchor - v1), using each earlier film's anchor as it was
+     computed in its own quarter.
+  5. v3 in the backtest is Amendment 9's variant B (stretch refitted each quarter on earlier errors), the source of the
+     x1.62 baseline. Thresholds are applied to unrounded numbers.
