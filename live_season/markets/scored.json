@@ -326,7 +326,7 @@
   "basis": "locked",
   "volume": 18149.671685,
   "forecast_m": 7.0,
-  "actual_m": 20.0,
+  "actual_m": 20.052,
   "checks": {
    "market_found": true,
    "mids_sum": 0.98,
@@ -423,7 +423,7 @@
   "basis": "locked",
   "volume": 22157.144641,
   "forecast_m": 14.7,
-  "actual_m": 56.0,
+  "actual_m": 55.612,
   "checks": {
    "market_found": true,
    "mids_sum": 1.123,

@@ -1,6 +1,6 @@
 # Amendment 11 results (pre-registered, from Dec 4 openings)
 
-Generated 2026-12-27 18:49. Rules: HYPOTHESES.md Amendment 11. Notional money only.
+Generated 2026-12-29 13:52. Rules: HYPOTHESES.md Amendment 11. Notional money only.
 
 | Film | Volume | Actual | Bracket | RPS ours | RPS v3 | RPS market | Log ours | Log market | Checks |
 |---|---|---|---|---|---|---|---|---|---|
@@ -8,8 +8,8 @@ Generated 2026-12-27 18:49. Rules: HYPOTHESES.md Amendment 11. Notional money on
 | Dune: Part Three | $66,199 | 78.001 | 70m-90m | 0.1532 | 0.1385 | 0.0111 | -2.163 | -0.281 | pass (mids 1.0) |
 | Avengers: Doomsday | $1,081,659 | 365.317 | 360m-400m | 0.7737 | 0.7468 | 0.0583 | -5.298 | -0.876 | pass (mids 1.018) |
 | Mr. Irrelevant | $9,526 | 9.5 | 8m-10m | 0.2848 | 0.2848 | 0.0687 | -2.962 | -1.31 | FAIL (mids 0.875) |
-| Werwulf | $18,150 | 20.0 | 20m-24m | 0.4236 | 0.4236 | 0.0564 | -4.247 | -1.449 | pass (mids 0.98) |
-| Jumanji: Open World | $22,157 | 56.0 | 55m-60m | 0.6799 | 0.6799 | 0.0841 | -5.298 | -2.306 | FAIL (mids 1.123) |
+| Werwulf | $18,150 | 20.052 | 20m-24m | 0.4236 | 0.4236 | 0.0564 | -4.247 | -1.449 | pass (mids 0.98) |
+| Jumanji: Open World | $22,157 | 55.612 | 55m-60m | 0.6799 | 0.6799 | 0.0841 | -5.298 | -2.306 | FAIL (mids 1.123) |
 
 Mean RPS (lower is better): ours 0.4161, v3 0.4091, market 0.0658 over 6 films.
 
