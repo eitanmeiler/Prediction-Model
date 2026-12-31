@@ -5353,5 +5353,10 @@
   "query": "/g/11v61g_q4b",
   "kind": "topic",
   "label": "The Exorcist: Martyrs"
+ },
+ "Pendulum|2027": {
+  "query": "Pendulum",
+  "kind": "term",
+  "label": "Pendulum"
  }
 }

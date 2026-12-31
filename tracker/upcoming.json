@@ -715,6 +715,20 @@
       "distributor": "Variance Films",
       "source": "wikipedia",
       "added": "2026-12-24"
+    },
+    {
+      "title": "The Legend of Zelda",
+      "release_date": "2027-04-30",
+      "distributor": "Sony Pictures Releasing",
+      "source": "wikipedia",
+      "added": "2026-12-31"
+    },
+    {
+      "title": "One Second After",
+      "release_date": "2027-04-30",
+      "distributor": "Roadside Attractions",
+      "source": "wikipedia",
+      "added": "2026-12-31"
     }
   ]
 }
