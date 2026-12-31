@@ -9,3 +9,4 @@ frozen_at_utc,git_commit,film_id,title,release_date,checkpoint,v3_forecast_m,v3_
 2026-12-22T17:24:21Z,5c22fa0,20261225_mr_irrelevant,Mr. Irrelevant,2026-12-25,T-7,3.9,2.2,8.9
 2026-12-23T18:28:19Z,c354507,20261225_werwulf,Werwulf,2026-12-25,T-7,7.0,4.0,15.8
 2026-12-23T18:28:19Z,c354507,20261225_jumanji_open_world,Jumanji: Open World,2026-12-25,T-7,14.7,8.4,33.4
+2026-12-31T04:34:47Z,55b8031,20270101_pendulum,Pendulum,2027-01-01,T-7,1.0,0.6,2.3

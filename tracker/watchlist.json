@@ -226,6 +226,14 @@
       "wiki_articles": {
         "film": "Mr._Irrelevant_(film)"
       }
+    },
+    {
+      "id": "pendulum_2027",
+      "title": "Pendulum",
+      "release_date": "2027-01-01",
+      "wiki_articles": {
+        "film": "Pendulum_(2027_film)"
+      }
     }
   ]
 }
